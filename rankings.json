@@ -1,7 +1,7 @@
 {
   "period": {
-    "start": "2026-11-28",
-    "end": "2026-12-04"
+    "start": "2026-12-05",
+    "end": "2026-12-11"
   },
   "generated": "2026-06-27",
   "promoFolder": "2026-08-03",
@@ -28,21 +28,22 @@
       },
       "total": 100,
       "cities": [
+        "Atsugi",
         "Beppu",
         "Chatan",
         "Fukuoka",
+        "Hakodate",
         "Kanazawa",
         "Kashiwa",
         "Kobe",
+        "Kumamoto",
         "Kyoto",
         "Nago",
         "Nagoya",
         "Naha",
-        "Narita",
         "Onna",
         "Osaka",
         "Sapporo",
-        "Takayama",
         "Tokyo"
       ],
       "hotels": [
@@ -51,316 +52,316 @@
           "hotel": "Sotetsu Grand Fresa Osaka - Namba",
           "code": "130959",
           "city": "Osaka",
-          "prevRank": 2,
-          "change": 1,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 2,
-          "hotel": "Sotetsu Fresa Inn Tokyo Kinshicho",
-          "code": "221292",
-          "city": "Tokyo",
           "prevRank": 1,
-          "change": -1,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 3,
-          "hotel": "KOKO HOTEL Osaka Namba Sennichimae",
-          "code": "1001365",
-          "city": "Osaka",
-          "prevRank": 4,
-          "change": 1,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 4,
-          "hotel": "Sotetsu Fresa Inn Nihombashi Ningyocho",
-          "code": "664615",
-          "city": "Tokyo",
-          "prevRank": 6,
-          "change": 2,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 5,
-          "hotel": "Sotetsu Fresa Inn Nihombashi Kayabacho",
-          "code": "667093",
-          "city": "Tokyo",
-          "prevRank": 5,
           "change": 0,
           "isNew": false,
           "promoPct": null
         },
         {
-          "rank": 6,
-          "hotel": "HOTEL TAVINOS Asakusa",
-          "code": "552889",
+          "rank": 2,
+          "hotel": "Sotetsu Fresa Inn Osaka Shinsaibashi",
+          "code": "346945",
+          "city": "Osaka",
+          "prevRank": 19,
+          "change": 17,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 3,
+          "hotel": "Sotetsu Fresa Inn Tokyo Kinshicho",
+          "code": "221292",
           "city": "Tokyo",
+          "prevRank": 2,
+          "change": -1,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 4,
+          "hotel": "Sotetsu Fresa Inn Kyoto Shijokarasuma",
+          "code": "178912",
+          "city": "Kyoto",
           "prevRank": 37,
-          "change": 31,
+          "change": 33,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 5,
+          "hotel": "KOKO HOTEL Osaka Namba Sennichimae",
+          "code": "1001365",
+          "city": "Osaka",
+          "prevRank": 3,
+          "change": -2,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 6,
+          "hotel": "Sotetsu Fresa Inn Nihombashi Kayabacho",
+          "code": "667093",
+          "city": "Tokyo",
+          "prevRank": 6,
+          "change": 0,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 7,
-          "hotel": "Hotel Monterey Fukuoka",
-          "code": "552124",
-          "city": "Fukuoka",
-          "prevRank": 14,
-          "change": 7,
+          "hotel": "Sotetsu Fresa Inn Osaka-Namba",
+          "code": "450433",
+          "city": "Osaka",
+          "prevRank": 26,
+          "change": 19,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 8,
-          "hotel": "KOKO HOTEL Sapporo Susukino 2nd",
-          "code": "1001925",
-          "city": "Sapporo",
-          "prevRank": 10,
-          "change": 2,
+          "hotel": "Sotetsu Fresa Inn Kobe Sannomiya",
+          "code": "409119",
+          "city": "Kobe",
+          "prevRank": 62,
+          "change": 54,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 9,
-          "hotel": "Oriental Hotel Fukuoka Hakata Station",
-          "code": "399985",
-          "city": "Fukuoka",
-          "prevRank": 53,
-          "change": 44,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 10,
-          "hotel": "Hotel Palm Royal Resort Kokusai Street",
-          "code": "629843",
-          "city": "Naha",
-          "prevRank": 16,
-          "change": 6,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 11,
-          "hotel": "Hotel Metropolitan Tokyo Ikebukuro",
-          "code": "141069",
-          "city": "Tokyo",
-          "prevRank": 9,
-          "change": -2,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 12,
-          "hotel": "Best Western Plus Nagoya Sakae",
-          "code": "995717",
-          "city": "Nagoya",
-          "prevRank": 18,
-          "change": 6,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 13,
-          "hotel": "Hiyori Hotel Osaka Namba Station",
-          "code": "444730",
-          "city": "Osaka",
-          "prevRank": 3,
-          "change": -10,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 14,
-          "hotel": "Shinjuku Granbell Hotel",
-          "code": "764481",
-          "city": "Tokyo",
-          "prevRank": 39,
-          "change": 25,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 15,
-          "hotel": "Shin Osaka Washington Hotel Plaza",
-          "code": "551313",
-          "city": "Osaka",
-          "prevRank": 13,
-          "change": -2,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 16,
           "hotel": "Smile Hotel Premium Osaka Higashi Shinsaibashi",
           "code": "285030",
           "city": "Osaka",
-          "prevRank": 36,
-          "change": 20,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 17,
-          "hotel": "Sotetsu Fresa Inn Tokyo Toyocho",
-          "code": "663510",
-          "city": "Tokyo",
-          "prevRank": 56,
-          "change": 39,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 18,
-          "hotel": "Sapporo Washington Hotel Plaza",
-          "code": "748760",
-          "city": "Sapporo",
-          "prevRank": 32,
-          "change": 14,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 19,
-          "hotel": "Sotetsu Fresa Inn Osaka Shinsaibashi",
-          "code": "346945",
-          "city": "Osaka",
-          "prevRank": 20,
-          "change": 1,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 20,
-          "hotel": "KOKO HOTEL Kobe Sannomiya",
-          "code": "768541",
-          "city": "Kobe",
-          "prevRank": 47,
-          "change": 27,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 21,
-          "hotel": "The OneFive Osaka Namba Kuromon",
-          "code": "1001578",
-          "city": "Osaka",
-          "prevRank": 26,
-          "change": 5,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 22,
-          "hotel": "Hotel IL Cuore Namba",
-          "code": "164418",
-          "city": "Osaka",
-          "prevRank": 15,
-          "change": -7,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 23,
-          "hotel": "Hotel Oriental Express Fukuoka Tenjin",
-          "code": "693407",
-          "city": "Fukuoka",
-          "prevRank": 29,
-          "change": 6,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 24,
-          "hotel": "The OneFive Osaka Shinsekai",
-          "code": "1001675",
-          "city": "Osaka",
-          "prevRank": 31,
+          "prevRank": 16,
           "change": 7,
           "isNew": false,
           "promoPct": null
         },
         {
-          "rank": 25,
-          "hotel": "Hotel Oriental Express Fukuoka Nakasu Kawabata",
-          "code": "687288",
-          "city": "Fukuoka",
-          "prevRank": 43,
-          "change": 18,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 26,
-          "hotel": "Sotetsu Fresa Inn Osaka-Namba",
-          "code": "450433",
-          "city": "Osaka",
-          "prevRank": 30,
-          "change": 4,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 27,
-          "hotel": "Vessel Hotel Campana Okinawa",
-          "code": "607761",
-          "city": "Chatan",
-          "prevRank": 95,
+          "rank": 10,
+          "hotel": "Sotetsu Fresa Inn Kyoto-Kiyomizu Gojo",
+          "code": "732266",
+          "city": "Kyoto",
+          "prevRank": 78,
           "change": 68,
           "isNew": false,
           "promoPct": null
         },
         {
-          "rank": 28,
-          "hotel": "KOKO HOTEL Osaka Shinsaibashi",
-          "code": "768491",
-          "city": "Osaka",
-          "prevRank": 8,
-          "change": -20,
+          "rank": 11,
+          "hotel": "Sotetsu Fresa Inn Ueno Okachimachi",
+          "code": "208576",
+          "city": "Tokyo",
+          "prevRank": 32,
+          "change": 21,
           "isNew": false,
           "promoPct": null
         },
         {
-          "rank": 29,
-          "hotel": "Hotel Granvia Osaka",
-          "code": "584277",
-          "city": "Osaka",
-          "prevRank": 22,
+          "rank": 12,
+          "hotel": "HOTEL TAVINOS Asakusa",
+          "code": "552889",
+          "city": "Tokyo",
+          "prevRank": 5,
           "change": -7,
           "isNew": false,
           "promoPct": null
         },
         {
-          "rank": 30,
-          "hotel": "Sotetsu Fresa Inn Daimon",
-          "code": "728878",
-          "city": "Tokyo",
-          "prevRank": 130,
-          "change": 100,
+          "rank": 13,
+          "hotel": "Hotel AMANEK Osaka Namba",
+          "code": "1001586",
+          "city": "Osaka",
+          "prevRank": 44,
+          "change": 31,
           "isNew": false,
           "promoPct": null
         },
         {
-          "rank": 31,
-          "hotel": "Sotetsu Fresa Inn Ueno Okachimachi",
-          "code": "208576",
+          "rank": 14,
+          "hotel": "Hotel Forza Hakataeki Chikushi Guchi II",
+          "code": "513215",
+          "city": "Fukuoka",
+          "prevRank": 128,
+          "change": 114,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 15,
+          "hotel": "Sotetsu Fresa Inn Kitahama",
+          "code": "262604",
+          "city": "Osaka",
+          "prevRank": 140,
+          "change": 125,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 16,
+          "hotel": "Hotel Metropolitan Tokyo Ikebukuro",
+          "code": "141069",
           "city": "Tokyo",
-          "prevRank": 61,
+          "prevRank": 11,
+          "change": -5,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 17,
+          "hotel": "Sotetsu Fresa Inn Daimon",
+          "code": "728878",
+          "city": "Tokyo",
+          "prevRank": 30,
+          "change": 13,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 18,
+          "hotel": "SOTETSU GRAND FRESA TAKADANOBABA",
+          "code": "752333",
+          "city": "Tokyo",
+          "prevRank": 49,
+          "change": 31,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 19,
+          "hotel": "Namba Oriental Hotel",
+          "code": "102887",
+          "city": "Osaka",
+          "prevRank": 60,
+          "change": 41,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 20,
+          "hotel": "New Otani Inn Tokyo",
+          "code": "662338",
+          "city": "Tokyo",
+          "prevRank": 50,
           "change": 30,
           "isNew": false,
           "promoPct": null
         },
         {
-          "rank": 32,
-          "hotel": "Smile Hotel Shinosaka",
-          "code": "693996",
+          "rank": 21,
+          "hotel": "Hiyori Hotel Osaka Namba Station",
+          "code": "444730",
           "city": "Osaka",
+          "prevRank": 13,
+          "change": -8,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 22,
+          "hotel": "Oriental Hotel Fukuoka Hakata Station",
+          "code": "399985",
+          "city": "Fukuoka",
+          "prevRank": 9,
+          "change": -13,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 23,
+          "hotel": "Sotetsu Fresa Inn Nihombashi Ningyocho",
+          "code": "664615",
+          "city": "Tokyo",
+          "prevRank": 4,
+          "change": -19,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 24,
+          "hotel": "Shinjuku Granbell Hotel",
+          "code": "764481",
+          "city": "Tokyo",
+          "prevRank": 14,
+          "change": -10,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 25,
+          "hotel": "KOKO HOTEL Osaka Shinsaibashi",
+          "code": "768491",
+          "city": "Osaka",
+          "prevRank": 28,
+          "change": 3,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 26,
+          "hotel": "Sotetsu Fresa Inn Ochanomizu Jimbocho",
+          "code": "848936",
+          "city": "Tokyo",
+          "prevRank": 46,
+          "change": 20,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 27,
+          "hotel": "KOKO HOTEL Sapporo Susukino 2nd",
+          "code": "1001925",
+          "city": "Sapporo",
+          "prevRank": 8,
+          "change": -19,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 28,
+          "hotel": "Sapporo Washington Hotel Plaza",
+          "code": "748760",
+          "city": "Sapporo",
+          "prevRank": 18,
+          "change": -10,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 29,
+          "hotel": "Shinjuku Washington Hotel Main",
+          "code": "614653",
+          "city": "Tokyo",
+          "prevRank": 33,
+          "change": 4,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 30,
+          "hotel": "Hotel Monte Hermana Fukuoka",
+          "code": "163030",
+          "city": "Fukuoka",
+          "prevRank": 63,
+          "change": 33,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 31,
+          "hotel": "Sotetsu Fresa Inn Higashi Shinjuku",
+          "code": "249494",
+          "city": "Tokyo",
+          "prevRank": 402,
+          "change": 371,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 32,
+          "hotel": "Hotel Oriental Express Fukuoka Tenjin",
+          "code": "693407",
+          "city": "Fukuoka",
           "prevRank": 23,
           "change": -9,
           "isNew": false,
@@ -368,561 +369,561 @@
         },
         {
           "rank": 33,
-          "hotel": "Shinjuku Washington Hotel Main",
-          "code": "614653",
-          "city": "Tokyo",
-          "prevRank": 27,
-          "change": -6,
+          "hotel": "Hotel Monterey Fukuoka",
+          "code": "552124",
+          "city": "Fukuoka",
+          "prevRank": 7,
+          "change": -26,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 34,
-          "hotel": "Vessel Hotel Campana Kyoto Gojo",
-          "code": "108838",
-          "city": "Kyoto",
-          "prevRank": 41,
-          "change": 7,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 35,
-          "hotel": "Smile Hotel Premium Osaka Hommachi",
-          "code": "229742",
-          "city": "Osaka",
-          "prevRank": 24,
-          "change": -11,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 36,
-          "hotel": "Sotetsu Fresa Inn Kyoto Shijokarasuma",
-          "code": "178912",
-          "city": "Kyoto",
-          "prevRank": 116,
-          "change": 80,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 37,
-          "hotel": "Sotetsu Fresa Inn Ginza Nanachome",
-          "code": "158197",
-          "city": "Tokyo",
-          "prevRank": 33,
-          "change": -4,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 38,
-          "hotel": "Sotetsu Fresa Inn Chiba Kashiwa",
-          "code": "659629",
-          "city": "Kashiwa",
-          "prevRank": 125,
-          "change": 87,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 39,
-          "hotel": "Hotel New Otani Tokyo Garden Tower",
-          "code": "850701",
-          "city": "Tokyo",
-          "prevRank": 12,
-          "change": -27,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 40,
           "hotel": "HOTEL TAVINOS Hamamatsucho",
           "code": "392229",
           "city": "Tokyo",
-          "prevRank": 108,
-          "change": 68,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 41,
-          "hotel": "KOKO HOTEL Osaka Namba Ebisucho",
-          "code": "731117",
-          "city": "Osaka",
-          "prevRank": 48,
-          "change": 7,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 42,
-          "hotel": "The OneFive Osaka Sakaisuji",
-          "code": "713373",
-          "city": "Osaka",
-          "prevRank": 11,
-          "change": -31,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 43,
-          "hotel": "Y's Cabin Osaka Namba",
-          "code": "187645",
-          "city": "Osaka",
-          "prevRank": 85,
-          "change": 42,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 44,
-          "hotel": "Hotel AMANEK Osaka Namba",
-          "code": "1001586",
-          "city": "Osaka",
-          "prevRank": 7,
-          "change": -37,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 45,
-          "hotel": "Washington R&B Hotel Sapporo Kita3 Nishi2",
-          "code": "554180",
-          "city": "Sapporo",
-          "prevRank": 91,
-          "change": 46,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 46,
-          "hotel": "Sotetsu Fresa Inn Ochanomizu Jimbocho",
-          "code": "848936",
-          "city": "Tokyo",
-          "prevRank": 25,
-          "change": -21,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 47,
-          "hotel": "Tokyu Stay Kanazawa",
-          "code": "495849",
-          "city": "Kanazawa",
-          "prevRank": 70,
-          "change": 23,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 48,
-          "hotel": "the b ginza",
-          "code": "683977",
-          "city": "Tokyo",
-          "prevRank": 21,
-          "change": -27,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 49,
-          "hotel": "SOTETSU GRAND FRESA TAKADANOBABA",
-          "code": "752333",
-          "city": "Tokyo",
-          "prevRank": 55,
+          "prevRank": 40,
           "change": 6,
           "isNew": false,
           "promoPct": null
         },
         {
-          "rank": 50,
-          "hotel": "New Otani Inn Tokyo",
-          "code": "662338",
-          "city": "Tokyo",
-          "prevRank": 52,
-          "change": 2,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 51,
+          "rank": 35,
           "hotel": "Sotetsu Fresa Inn Kanda Otemachi",
           "code": "669994",
           "city": "Tokyo",
-          "prevRank": 44,
-          "change": -7,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 52,
-          "hotel": "Hakata Nakasu Washington Hotel Plaza",
-          "code": "560918",
-          "city": "Fukuoka",
-          "prevRank": 62,
-          "change": 10,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 53,
-          "hotel": "HOTEL TAVINOS Kyoto",
-          "code": "703444",
-          "city": "Kyoto",
-          "prevRank": 100,
-          "change": 47,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 54,
-          "hotel": "hotel androoms Naha Port",
-          "code": "746964",
-          "city": "Naha",
-          "prevRank": 17,
-          "change": -37,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 55,
-          "hotel": "Vessel Hotel Campana Susukino",
-          "code": "417502",
-          "city": "Sapporo",
-          "prevRank": 105,
-          "change": 50,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 56,
-          "hotel": "Living Inn Asahibashi Ekimae Premier",
-          "code": "182883",
-          "city": "Naha",
-          "prevRank": 67,
-          "change": 11,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 57,
-          "hotel": "Smile Hotel Osaka Yotsubashi",
-          "code": "763368",
-          "city": "Osaka",
-          "prevRank": 40,
-          "change": -17,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 58,
-          "hotel": "the b Kobe",
-          "code": "189791",
-          "city": "Kobe",
-          "prevRank": 98,
-          "change": 40,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 59,
-          "hotel": "Hotel Sunroute Sopra Kobe",
-          "code": "499226",
-          "city": "Kobe",
-          "prevRank": 84,
-          "change": 25,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 60,
-          "hotel": "Hiyori Ocean Resort Okinawa",
-          "code": "645897",
-          "city": "Onna",
-          "prevRank": 71,
-          "change": 11,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 61,
-          "hotel": "Namba Oriental Hotel",
-          "code": "102887",
-          "city": "Osaka",
           "prevRank": 51,
-          "change": -10,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 62,
-          "hotel": "Sotetsu Fresa Inn Kobe Sannomiya",
-          "code": "409119",
-          "city": "Kobe",
-          "prevRank": 34,
-          "change": -28,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 63,
-          "hotel": "Hotel Monte Hermana Fukuoka",
-          "code": "163030",
-          "city": "Fukuoka",
-          "prevRank": 79,
           "change": 16,
           "isNew": false,
           "promoPct": null
         },
         {
-          "rank": 64,
-          "hotel": "Sotetsu Fresa Inn Kyoto Hachijoguchi",
-          "code": "178910",
-          "city": "Kyoto",
-          "prevRank": 92,
-          "change": 28,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 65,
-          "hotel": "Vessel Inn Sapporo Nakajima Park",
-          "code": "675061",
-          "city": "Sapporo",
-          "prevRank": 38,
-          "change": -27,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 66,
-          "hotel": "Pearl Hotel Ryogoku",
-          "code": "119842",
-          "city": "Tokyo",
-          "prevRank": 75,
-          "change": 9,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 67,
-          "hotel": "Washington R&B Hotel Hakataekimae Dai 2",
-          "code": "279206",
+          "rank": 36,
+          "hotel": "Hotel Oriental Express Fukuoka Nakasu Kawabata",
+          "code": "687288",
           "city": "Fukuoka",
-          "prevRank": 35,
-          "change": -32,
+          "prevRank": 25,
+          "change": -11,
           "isNew": false,
           "promoPct": null
         },
         {
-          "rank": 68,
-          "hotel": "Tokyu Stay Hakata",
-          "code": "275515",
-          "city": "Fukuoka",
-          "prevRank": 167,
-          "change": 99,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 69,
-          "hotel": "Oriental Hotel Okinawa Resort & Spa",
-          "code": "124746",
-          "city": "Nago",
-          "prevRank": 412,
-          "change": 343,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 70,
-          "hotel": "Hotel Amanek Shinjuku Kabukicho",
-          "code": "834452",
-          "city": "Tokyo",
-          "prevRank": 94,
-          "change": 24,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 71,
-          "hotel": "Smile Hotel Osaka Nakanoshima",
-          "code": "693932",
-          "city": "Osaka",
-          "prevRank": 73,
-          "change": 2,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 72,
-          "hotel": "Y's Cabin & Hotel Naha Kokusai Dori",
-          "code": "287482",
-          "city": "Naha",
-          "prevRank": 90,
-          "change": 18,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 73,
-          "hotel": "Smile Hotel PREMIUM SAPPOROSUSUKINO",
-          "code": "235485",
-          "city": "Sapporo",
-          "prevRank": 139,
-          "change": 66,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 74,
-          "hotel": "Sotetsu Fresa Inn Tokyo-Kanda",
-          "code": "245359",
-          "city": "Tokyo",
-          "prevRank": 54,
-          "change": -20,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 75,
-          "hotel": "Pearl Hotel Shinjuku Akebonobashi",
-          "code": "350682",
-          "city": "Tokyo",
-          "prevRank": 19,
-          "change": -56,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 76,
-          "hotel": "Hida Takayama Washington Hotel Plaza",
-          "code": "499250",
-          "city": "Takayama",
-          "prevRank": 74,
-          "change": -2,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 77,
-          "hotel": "Sotetsu Fresa Inn Kyoto-Kiyomizu Gojo",
-          "code": "732266",
-          "city": "Kyoto",
-          "prevRank": 131,
-          "change": 54,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 78,
-          "hotel": "Toyoko Inn Osaka Namba Nippombashi",
-          "code": "186054",
-          "city": "Osaka",
-          "prevRank": 173,
-          "change": 95,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 79,
-          "hotel": "Sotetsu Fresa Inn Nagoya-Shinkansenguchi",
-          "code": "712350",
-          "city": "Nagoya",
-          "prevRank": 101,
-          "change": 22,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 80,
-          "hotel": "Toyoko Inn Osaka Abeno Tennoji",
-          "code": "186048",
-          "city": "Osaka",
-          "prevRank": 49,
-          "change": -31,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 81,
-          "hotel": "Toyoko Inn Osaka Shinsaibashi Nishi",
-          "code": "186024",
-          "city": "Osaka",
-          "prevRank": 82,
-          "change": 1,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 82,
-          "hotel": "Hotel Blion Naha",
-          "code": "621521",
-          "city": "Naha",
-          "prevRank": 203,
-          "change": 121,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 83,
+          "rank": 37,
           "hotel": "Kobe Meriken Park Oriental Hotel",
           "code": "822540",
           "city": "Kobe",
-          "prevRank": 60,
+          "prevRank": 83,
+          "change": 46,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 38,
+          "hotel": "Shin Osaka Washington Hotel Plaza",
+          "code": "551313",
+          "city": "Osaka",
+          "prevRank": 15,
           "change": -23,
           "isNew": false,
           "promoPct": null
         },
         {
-          "rank": 84,
-          "hotel": "The Rise Osaka Kitashinchi",
-          "code": "441346",
+          "rank": 39,
+          "hotel": "Sotetsu Fresa Inn Kyoto Hachijoguchi",
+          "code": "178910",
+          "city": "Kyoto",
+          "prevRank": 64,
+          "change": 25,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 40,
+          "hotel": "Hotel Monterey Hanzomon",
+          "code": "155719",
+          "city": "Tokyo",
+          "prevRank": 88,
+          "change": 48,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 41,
+          "hotel": "Smile Hotel Premium Osaka Hommachi",
+          "code": "229742",
           "city": "Osaka",
-          "prevRank": 99,
-          "change": 15,
+          "prevRank": 35,
+          "change": -6,
           "isNew": false,
           "promoPct": null
         },
         {
-          "rank": 85,
-          "hotel": "AMANEK Beppu YULA-RE",
-          "code": "713510",
-          "city": "Beppu",
-          "prevRank": 117,
-          "change": 32,
+          "rank": 42,
+          "hotel": "Hotel Gracery Shinjuku",
+          "code": "845586",
+          "city": "Tokyo",
+          "prevRank": 143,
+          "change": 101,
           "isNew": false,
           "promoPct": null
         },
         {
-          "rank": 86,
+          "rank": 43,
+          "hotel": "KOKO HOTEL Kobe Sannomiya",
+          "code": "768541",
+          "city": "Kobe",
+          "prevRank": 20,
+          "change": -23,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 44,
+          "hotel": "The OneFive Osaka Namba Kuromon",
+          "code": "1001578",
+          "city": "Osaka",
+          "prevRank": 21,
+          "change": -23,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 45,
+          "hotel": "Vessel Hotel Campana Kyoto Gojo",
+          "code": "108838",
+          "city": "Kyoto",
+          "prevRank": 34,
+          "change": -11,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 46,
+          "hotel": "The OneFive Osaka Sakaisuji",
+          "code": "713373",
+          "city": "Osaka",
+          "prevRank": 42,
+          "change": -4,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 47,
+          "hotel": "Smile Hotel Shinosaka",
+          "code": "693996",
+          "city": "Osaka",
+          "prevRank": 31,
+          "change": -16,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 48,
+          "hotel": "KOKO HOTEL Osaka Namba Ebisucho",
+          "code": "731117",
+          "city": "Osaka",
+          "prevRank": 41,
+          "change": -7,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 49,
+          "hotel": "HOTEL TAVINOS Kyoto",
+          "code": "703444",
+          "city": "Kyoto",
+          "prevRank": 53,
+          "change": 4,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 50,
+          "hotel": "Hotel Sunroute Plaza Shinjuku",
+          "code": "181491",
+          "city": "Tokyo",
+          "prevRank": 107,
+          "change": 57,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 51,
+          "hotel": "Miyako Hotel Hakata",
+          "code": "101842",
+          "city": "Fukuoka",
+          "prevRank": 87,
+          "change": 36,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 52,
+          "hotel": "Sotetsu Fresa Inn Tokyo-Kanda",
+          "code": "245359",
+          "city": "Tokyo",
+          "prevRank": 74,
+          "change": 22,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 53,
+          "hotel": "Sotetsu Fresa Inn Tokyo Toyocho",
+          "code": "663510",
+          "city": "Tokyo",
+          "prevRank": 17,
+          "change": -36,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 54,
+          "hotel": "Vessel Hotel Campana Okinawa",
+          "code": "607761",
+          "city": "Chatan",
+          "prevRank": 27,
+          "change": -27,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 55,
+          "hotel": "Living Inn Asahibashi Ekimae Premier",
+          "code": "182883",
+          "city": "Naha",
+          "prevRank": 55,
+          "change": 0,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 56,
           "hotel": "Red Roof Inn & Suites Osaka - Namba/Nippombashi",
           "code": "206762",
           "city": "Osaka",
-          "prevRank": 42,
+          "prevRank": 86,
+          "change": 30,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 57,
+          "hotel": "Hotel Monte Hermana Tokyo",
+          "code": "746262",
+          "city": "Tokyo",
+          "prevRank": 109,
+          "change": 52,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 58,
+          "hotel": "THE POCKET HOTEL Kyoto-Karasumagojo",
+          "code": "642814",
+          "city": "Kyoto",
+          "prevRank": 158,
+          "change": 100,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 59,
+          "hotel": "the b ginza",
+          "code": "683977",
+          "city": "Tokyo",
+          "prevRank": 48,
+          "change": -11,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 60,
+          "hotel": "The OneFive Osaka Shinsekai",
+          "code": "1001675",
+          "city": "Osaka",
+          "prevRank": 24,
+          "change": -36,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 61,
+          "hotel": "hotel androoms Naha Port",
+          "code": "746964",
+          "city": "Naha",
+          "prevRank": 54,
+          "change": -7,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 62,
+          "hotel": "Hotel Palm Royal Resort Kokusai Street",
+          "code": "629843",
+          "city": "Naha",
+          "prevRank": 10,
+          "change": -52,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 63,
+          "hotel": "Smile Hotel Osaka Yotsubashi",
+          "code": "763368",
+          "city": "Osaka",
+          "prevRank": 57,
+          "change": -6,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 64,
+          "hotel": "Hotel Century Art",
+          "code": "886586",
+          "city": "Fukuoka",
+          "prevRank": 97,
+          "change": 33,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 65,
+          "hotel": "Hakata Nakasu Washington Hotel Plaza",
+          "code": "560918",
+          "city": "Fukuoka",
+          "prevRank": 52,
+          "change": -13,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 66,
+          "hotel": "Sotetsu Grand Fresa Tokyo - Bay Ariake",
+          "code": "327376",
+          "city": "Tokyo",
+          "prevRank": 105,
+          "change": 39,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 67,
+          "hotel": "Hotel IL Cuore Namba",
+          "code": "164418",
+          "city": "Osaka",
+          "prevRank": 22,
+          "change": -45,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 68,
+          "hotel": "Hiyori Ocean Resort Okinawa",
+          "code": "645897",
+          "city": "Onna",
+          "prevRank": 59,
+          "change": -9,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 69,
+          "hotel": "Hotel New Otani Tokyo Garden Tower",
+          "code": "850701",
+          "city": "Tokyo",
+          "prevRank": 39,
+          "change": -30,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 70,
+          "hotel": "Hotel La Foresta By Rigna",
+          "code": "752162",
+          "city": "Fukuoka",
+          "prevRank": 117,
+          "change": 47,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 71,
+          "hotel": "Washington R&B Hotel Hakataekimae Dai 2",
+          "code": "279206",
+          "city": "Fukuoka",
+          "prevRank": 67,
+          "change": -4,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 72,
+          "hotel": "Y's Cabin Osaka Namba",
+          "code": "187645",
+          "city": "Osaka",
+          "prevRank": 43,
+          "change": -29,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 73,
+          "hotel": "Hotel Granvia Osaka",
+          "code": "584277",
+          "city": "Osaka",
+          "prevRank": 29,
           "change": -44,
           "isNew": false,
           "promoPct": null
         },
         {
-          "rank": 87,
-          "hotel": "Miyako Hotel Hakata",
-          "code": "101842",
+          "rank": 74,
+          "hotel": "Y's Cabin & Hotel Naha Kokusai Dori",
+          "code": "287482",
+          "city": "Naha",
+          "prevRank": 72,
+          "change": -2,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 75,
+          "hotel": "Tokyo Prince Hotel",
+          "code": "123220",
+          "city": "Tokyo",
+          "prevRank": 132,
+          "change": 57,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 76,
+          "hotel": "SOTETSU GRAND FRESA KUMAMOTO",
+          "code": "793233",
+          "city": "Kumamoto",
+          "prevRank": 176,
+          "change": 100,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 77,
+          "hotel": "the b Kobe",
+          "code": "189791",
+          "city": "Kobe",
+          "prevRank": 61,
+          "change": -16,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 78,
+          "hotel": "Smile Hotel Osaka Nakanoshima",
+          "code": "693932",
+          "city": "Osaka",
+          "prevRank": 71,
+          "change": -7,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 79,
+          "hotel": "Oriental Hotel Universal City",
+          "code": "717930",
+          "city": "Osaka",
+          "prevRank": 122,
+          "change": 43,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 80,
+          "hotel": "Sotetsu Fresa Inn Nagoya Sakuradoriguchi",
+          "code": "531806",
+          "city": "Nagoya",
+          "prevRank": 95,
+          "change": 15,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 81,
+          "hotel": "Hotel Amanek Shinjuku Kabukicho",
+          "code": "834452",
+          "city": "Tokyo",
+          "prevRank": 70,
+          "change": -11,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 82,
+          "hotel": "Sotetsu Fresa Inn Ginza Nanachome",
+          "code": "158197",
+          "city": "Tokyo",
+          "prevRank": 36,
+          "change": -46,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 83,
+          "hotel": "Vessel Inn Sapporo Nakajima Park",
+          "code": "675061",
+          "city": "Sapporo",
+          "prevRank": 65,
+          "change": -18,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 84,
+          "hotel": "Sotetsu Fresa Inn Chiba Kashiwa",
+          "code": "659629",
+          "city": "Kashiwa",
+          "prevRank": 38,
+          "change": -46,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 85,
+          "hotel": "La'gent Stay Hakodate Ekimae",
+          "code": "471974",
+          "city": "Hakodate",
+          "prevRank": 138,
+          "change": 53,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 86,
+          "hotel": "the b hakata",
+          "code": "350700",
           "city": "Fukuoka",
-          "prevRank": 63,
-          "change": -24,
+          "prevRank": 103,
+          "change": 17,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 87,
+          "hotel": "& Here Osaka Namba",
+          "code": "1001022",
+          "city": "Osaka",
+          "prevRank": 147,
+          "change": 60,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 88,
-          "hotel": "Pearl Hotel Kayabachou",
-          "code": "119845",
-          "city": "Tokyo",
-          "prevRank": 115,
-          "change": 27,
+          "hotel": "Tokyu Stay Kanazawa",
+          "code": "495849",
+          "city": "Kanazawa",
+          "prevRank": 47,
+          "change": -41,
           "isNew": false,
           "promoPct": null
         },
@@ -931,118 +932,118 @@
           "hotel": "Daiwa Roynet Hotel Osaka Sakaisuji Honmachi PREMIER",
           "code": "725693",
           "city": "Osaka",
-          "prevRank": 28,
-          "change": -61,
+          "prevRank": 89,
+          "change": 0,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 90,
-          "hotel": "Hotel Monterey Hanzomon",
-          "code": "155719",
-          "city": "Tokyo",
-          "prevRank": 76,
-          "change": -14,
+          "hotel": "The Rise Osaka Kitashinchi",
+          "code": "441346",
+          "city": "Osaka",
+          "prevRank": 84,
+          "change": -6,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 91,
-          "hotel": "KOKO HOTEL Hakata Station",
-          "code": "142240",
+          "hotel": "Hotel Monterey La Soeur Fukuoka",
+          "code": "169327",
           "city": "Fukuoka",
-          "prevRank": 211,
-          "change": 120,
+          "prevRank": 104,
+          "change": 13,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 92,
-          "hotel": "Hotel Nets Sapporo",
-          "code": "202270",
-          "city": "Sapporo",
-          "prevRank": 127,
-          "change": 35,
+          "hotel": "Sotetsu Fresa Inn Tokyo Roppongi",
+          "code": "204439",
+          "city": "Tokyo",
+          "prevRank": 133,
+          "change": 41,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 93,
-          "hotel": "REGIONIA by Quintessa Sapporo Sta. Front",
-          "code": "1001884",
-          "city": "Sapporo",
-          "prevRank": 175,
-          "change": 82,
+          "hotel": "Pearl Hotel Ryogoku",
+          "code": "119842",
+          "city": "Tokyo",
+          "prevRank": 66,
+          "change": -27,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 94,
-          "hotel": "Jozankei Yurakusoan",
-          "code": "892028",
-          "city": "Sapporo",
-          "prevRank": 59,
-          "change": -35,
+          "hotel": "Oriental Hotel Okinawa Resort & Spa",
+          "code": "124746",
+          "city": "Nago",
+          "prevRank": 69,
+          "change": -25,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 95,
-          "hotel": "Sotetsu Fresa Inn Nagoya Sakuradoriguchi",
-          "code": "531806",
-          "city": "Nagoya",
-          "prevRank": 45,
-          "change": -50,
+          "hotel": "the b sapporo",
+          "code": "982751",
+          "city": "Sapporo",
+          "prevRank": 174,
+          "change": 79,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 96,
-          "hotel": "Sotetsu Fresa Inn Tokyo Kyobashi",
-          "code": "604433",
+          "hotel": "Pearl Hotel Shinjuku Akebonobashi",
+          "code": "350682",
           "city": "Tokyo",
-          "prevRank": 144,
-          "change": 48,
+          "prevRank": 75,
+          "change": -21,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 97,
-          "hotel": "Hotel Century Art",
-          "code": "886586",
-          "city": "Fukuoka",
-          "prevRank": 65,
-          "change": -32,
+          "hotel": "AMANEK Beppu YULA-RE",
+          "code": "713510",
+          "city": "Beppu",
+          "prevRank": 85,
+          "change": -12,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 98,
-          "hotel": "Toyoko Inn Okinawa Naha Omoromachi Ekimae",
-          "code": "186124",
-          "city": "Naha",
-          "prevRank": 113,
-          "change": 15,
+          "hotel": "Pearl Hotel Kayabachou",
+          "code": "119845",
+          "city": "Tokyo",
+          "prevRank": 91,
+          "change": -7,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 99,
-          "hotel": "Cross Hotel Kyoto",
-          "code": "327807",
-          "city": "Kyoto",
-          "prevRank": 225,
-          "change": 126,
+          "hotel": "Hotel Resol Trinity Sapporo",
+          "code": "551528",
+          "city": "Sapporo",
+          "prevRank": 245,
+          "change": 146,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 100,
-          "hotel": "Richmond Hotel Narita",
-          "code": "491201",
-          "city": "Narita",
-          "prevRank": 164,
-          "change": 64,
+          "hotel": "Hotel Vista Atsugi",
+          "code": "430600",
+          "city": "Atsugi",
+          "prevRank": 168,
+          "change": 68,
           "isNew": false,
           "promoPct": null
         }
@@ -1053,56 +1054,56 @@
           "city": "Osaka"
         },
         "topClimber": {
-          "hotel": "Oriental Hotel Okinawa Resort & Spa",
-          "city": "Nago",
-          "change": 343
+          "hotel": "Sotetsu Fresa Inn Higashi Shinjuku",
+          "city": "Tokyo",
+          "change": 371
         },
         "topFaller": {
-          "hotel": "Daiwa Roynet Hotel Osaka Sakaisuji Honmachi PREMIER",
-          "city": "Osaka",
-          "change": -61
+          "hotel": "Hotel Palm Royal Resort Kokusai Street",
+          "city": "Naha",
+          "change": -52
         },
         "newCount": 0,
         "newExample": null,
         "hotCity": {
-          "city": "Osaka",
-          "count": 27
+          "city": "Tokyo",
+          "count": 31
         },
         "risingCity": {
           "city": "Tokyo",
-          "count": 13,
-          "up": 411
+          "count": 17,
+          "up": 929
         },
-        "climbCount": 64,
-        "fallCount": 35,
+        "climbCount": 47,
+        "fallCount": 49,
         "actions": [
           {
             "key": "recRisingCity",
             "p": {
               "city": "Tokyo",
-              "n": 13
+              "n": 17
             }
           },
           {
             "key": "recClimber",
             "p": {
-              "hotel": "Oriental Hotel Okinawa Resort & Spa",
-              "city": "Nago",
-              "n": 343
+              "hotel": "Sotetsu Fresa Inn Higashi Shinjuku",
+              "city": "Tokyo",
+              "n": 371
             }
           },
           {
             "key": "recHotCity",
             "p": {
-              "city": "Osaka",
-              "n": 27
+              "city": "Tokyo",
+              "n": 31
             }
           },
           {
             "key": "recFaller",
             "p": {
-              "hotel": "Daiwa Roynet Hotel Osaka Sakaisuji Honmachi PREMIER",
-              "n": 61
+              "hotel": "Hotel Palm Royal Resort Kokusai Street",
+              "n": 52
             }
           }
         ]
@@ -1110,21 +1111,21 @@
       "cityRanking": [
         {
           "rank": 1,
-          "city": "Tokyo",
+          "city": "Osaka",
           "prevRank": 2,
           "change": 1,
           "isNew": false,
-          "share": 28.2,
-          "hotels": 25
+          "share": 31.1,
+          "hotels": 27
         },
         {
           "rank": 2,
-          "city": "Osaka",
+          "city": "Tokyo",
           "prevRank": 1,
           "change": -1,
           "isNew": false,
-          "share": 27.9,
-          "hotels": 27
+          "share": 28.8,
+          "hotels": 31
         },
         {
           "rank": 3,
@@ -1132,44 +1133,44 @@
           "prevRank": 3,
           "change": 0,
           "isNew": false,
-          "share": 10.4,
-          "hotels": 11
+          "share": 10.3,
+          "hotels": 13
         },
         {
           "rank": 4,
-          "city": "Sapporo",
-          "prevRank": 4,
-          "change": 0,
+          "city": "Kyoto",
+          "prevRank": 5,
+          "change": 1,
           "isNew": false,
-          "share": 6.8,
-          "hotels": 9
+          "share": 7.1,
+          "hotels": 6
         },
         {
           "rank": 5,
-          "city": "Kyoto",
-          "prevRank": 6,
-          "change": 1,
+          "city": "Sapporo",
+          "prevRank": 4,
+          "change": -1,
           "isNew": false,
-          "share": 4.8,
-          "hotels": 6
+          "share": 4.7,
+          "hotels": 5
         },
         {
           "rank": 6,
-          "city": "Naha",
-          "prevRank": 5,
-          "change": -1,
+          "city": "Kobe",
+          "prevRank": 7,
+          "change": 1,
           "isNew": false,
-          "share": 4.4,
-          "hotels": 6
+          "share": 3.9,
+          "hotels": 4
         },
         {
           "rank": 7,
-          "city": "Kobe",
-          "prevRank": 7,
-          "change": 0,
+          "city": "Naha",
+          "prevRank": 6,
+          "change": -1,
           "isNew": false,
-          "share": 3.3,
-          "hotels": 5
+          "share": 3,
+          "hotels": 4
         },
         {
           "rank": 8,
@@ -1177,113 +1178,113 @@
           "prevRank": 8,
           "change": 0,
           "isNew": false,
-          "share": 2.5,
-          "hotels": 3
-        },
-        {
-          "rank": 9,
-          "city": "Chatan",
-          "prevRank": 15,
-          "change": 6,
-          "isNew": false,
-          "share": 1,
+          "share": 1.1,
           "hotels": 1
         },
         {
-          "rank": 10,
-          "city": "Kanazawa",
-          "prevRank": 9,
-          "change": -1,
+          "rank": 9,
+          "city": "Kumamoto",
+          "prevRank": 14,
+          "change": 5,
           "isNew": false,
           "share": 0.8,
           "hotels": 1
         },
         {
-          "rank": 11,
-          "city": "Kashiwa",
-          "prevRank": 24,
-          "change": 13,
+          "rank": 10,
+          "city": "Chatan",
+          "prevRank": 9,
+          "change": -1,
           "isNew": false,
           "share": 0.7,
           "hotels": 1
         },
         {
-          "rank": 12,
+          "rank": 11,
           "city": "Onna",
-          "prevRank": 14,
-          "change": 2,
+          "prevRank": 12,
+          "change": 1,
+          "isNew": false,
+          "share": 0.6,
+          "hotels": 1
+        },
+        {
+          "rank": 12,
+          "city": "Kanazawa",
+          "prevRank": 10,
+          "change": -2,
           "isNew": false,
           "share": 0.5,
           "hotels": 1
         },
         {
           "rank": 13,
-          "city": "Nago",
-          "prevRank": 50,
-          "change": 37,
-          "isNew": false,
-          "share": 0.5,
-          "hotels": 1
-        },
-        {
-          "rank": 14,
-          "city": "Kumamoto",
-          "prevRank": 12,
-          "change": -2,
+          "city": "Yokohama",
+          "prevRank": 22,
+          "change": 9,
           "isNew": false,
           "share": 0.5,
           "hotels": 0
         },
         {
-          "rank": 15,
+          "rank": 14,
           "city": "Hakodate",
-          "prevRank": 11,
-          "change": -4,
+          "prevRank": 15,
+          "change": 1,
           "isNew": false,
-          "share": 0.5,
+          "share": 0.4,
+          "hotels": 1
+        },
+        {
+          "rank": 15,
+          "city": "Takayama",
+          "prevRank": 17,
+          "change": 2,
+          "isNew": false,
+          "share": 0.4,
           "hotels": 0
         },
         {
           "rank": 16,
-          "city": "Hiroshima",
+          "city": "Nago",
           "prevRank": 13,
           "change": -3,
-          "isNew": false,
-          "share": 0.5,
-          "hotels": 0
-        },
-        {
-          "rank": 17,
-          "city": "Takayama",
-          "prevRank": 17,
-          "change": 0,
           "isNew": false,
           "share": 0.4,
           "hotels": 1
         },
         {
-          "rank": 18,
-          "city": "Kagoshima",
-          "prevRank": 18,
-          "change": 0,
+          "rank": 17,
+          "city": "Matsuyama",
+          "prevRank": 27,
+          "change": 10,
           "isNew": false,
           "share": 0.4,
+          "hotels": 0
+        },
+        {
+          "rank": 18,
+          "city": "Hiroshima",
+          "prevRank": 16,
+          "change": -2,
+          "isNew": false,
+          "share": 0.3,
           "hotels": 0
         },
         {
           "rank": 19,
-          "city": "Fukuyama",
-          "prevRank": 27,
-          "change": 8,
+          "city": "Kashiwa",
+          "prevRank": 11,
+          "change": -8,
           "isNew": false,
-          "share": 0.4,
-          "hotels": 0
+          "share": 0.3,
+          "hotels": 1
         },
         {
           "rank": 20,
           "city": "Beppu",
-          "prevRank": 22,
-          "change": 2,
+          "prevRank": 20,
+          "change": 0,
           "isNew": false,
           "share": 0.3,
           "hotels": 1
@@ -1293,35 +1294,35 @@
         "checkinMonths": [
           {
             "month": "2026-11",
-            "pct": 2
+            "pct": 0
           },
           {
             "month": "2026-12",
-            "pct": 50.1
+            "pct": 45.4
           },
           {
             "month": "2027-01",
-            "pct": 21.1
+            "pct": 27
           },
           {
             "month": "2027-02",
-            "pct": 12
+            "pct": 13.1
           },
           {
             "month": "2027-03",
-            "pct": 7.1
+            "pct": 7.2
           },
           {
             "month": "2027-04",
-            "pct": 2.8
+            "pct": 2.5
           },
           {
             "month": "2027-05",
-            "pct": 2.2
+            "pct": 1.8
           },
           {
             "month": "2027-06",
-            "pct": 1
+            "pct": 0.7
           },
           {
             "month": "2027-07",
@@ -1329,11 +1330,11 @@
           },
           {
             "month": "2027-08",
-            "pct": 0.3
+            "pct": 0.5
           },
           {
             "month": "2027-09",
-            "pct": 0.3
+            "pct": 0.4
           },
           {
             "month": "2027-10",
@@ -1341,7 +1342,7 @@
           },
           {
             "month": "2027-11",
-            "pct": 0.2
+            "pct": 0.3
           },
           {
             "month": "2027-12",
@@ -1351,74 +1352,74 @@
         "losDist": [
           {
             "nights": "1",
-            "pct": 41.3
+            "pct": 40.2
           },
           {
             "nights": "2",
-            "pct": 25.9
+            "pct": 25.3
           },
           {
             "nights": "3",
-            "pct": 15.8
+            "pct": 17
           },
           {
             "nights": "4+",
-            "pct": 17
+            "pct": 17.5
           }
         ],
         "leadDist": [
           {
             "band": "<7",
-            "pct": 15.9
+            "pct": 18.4
           },
           {
             "band": "7-14",
-            "pct": 14.4
+            "pct": 13.8
           },
           {
             "band": "15-30",
-            "pct": 21.2
+            "pct": 19.8
           },
           {
             "band": "31-60",
-            "pct": 21.2
+            "pct": 23.9
           },
           {
             "band": "60+",
-            "pct": 27.2
+            "pct": 24.2
           }
         ],
         "dowDist": [
           {
             "dow": 0,
-            "pct": 13.3
+            "pct": 14.6
           },
           {
             "dow": 1,
-            "pct": 12.3
+            "pct": 13
           },
           {
             "dow": 2,
-            "pct": 13.2
+            "pct": 13.4
           },
           {
             "dow": 3,
-            "pct": 12.3
+            "pct": 12.7
           },
           {
             "dow": 4,
-            "pct": 13.6
+            "pct": 12.9
           },
           {
             "dow": 5,
-            "pct": 16.5
+            "pct": 16.2
           },
           {
             "dow": 6,
-            "pct": 18.7
+            "pct": 17.2
           }
         ],
-        "avgLeadDays": 47,
+        "avgLeadDays": 44,
         "avgLOS": 2.3
       },
       "promotions": [],
@@ -1450,7 +1451,6 @@
         "Incheon",
         "Jeju City",
         "Jinju",
-        "Pyeongchang",
         "Seogwipo",
         "Seoul",
         "Sokcho"
@@ -1458,351 +1458,351 @@
       "hotels": [
         {
           "rank": 1,
-          "hotel": "Sotetsu Hotels The Splaisir Seoul Myeongdong",
-          "code": "160465",
+          "hotel": "Roynet Hotel Seoul Mapo",
+          "code": "741474",
           "city": "Seoul",
-          "prevRank": 22,
-          "change": 21,
+          "prevRank": 2,
+          "change": 1,
           "isNew": false,
           "promoPct": 15
         },
         {
           "rank": 2,
-          "hotel": "Roynet Hotel Seoul Mapo",
-          "code": "741474",
-          "city": "Seoul",
-          "prevRank": 1,
-          "change": -1,
-          "isNew": false,
-          "promoPct": 15
-        },
-        {
-          "rank": 3,
           "hotel": "MYME Hotel",
           "code": "1001793",
           "city": "Seoul",
-          "prevRank": 6,
-          "change": 3,
+          "prevRank": 3,
+          "change": 1,
           "isNew": false,
           "promoPct": 40
+        },
+        {
+          "rank": 3,
+          "hotel": "N285 Hotel Insadong",
+          "code": "812953",
+          "city": "Seoul",
+          "prevRank": 5,
+          "change": 2,
+          "isNew": false,
+          "promoPct": 35
         },
         {
           "rank": 4,
           "hotel": "The Stay Classic Myeongdong",
           "code": "886479",
           "city": "Seoul",
-          "prevRank": 2,
-          "change": -2,
+          "prevRank": 4,
+          "change": 0,
           "isNew": false,
           "promoPct": 5
         },
         {
           "rank": 5,
-          "hotel": "N285 Hotel Insadong",
-          "code": "812953",
-          "city": "Seoul",
-          "prevRank": 12,
-          "change": 7,
-          "isNew": false,
-          "promoPct": 35
-        },
-        {
-          "rank": 6,
-          "hotel": "Sollago Myeongdong Hotel & Residence",
-          "code": "960244",
-          "city": "Seoul",
-          "prevRank": 18,
-          "change": 12,
-          "isNew": false,
-          "promoPct": 59
-        },
-        {
-          "rank": 7,
-          "hotel": "Rosana Hotel",
-          "code": "693461",
-          "city": "Seoul",
-          "prevRank": 5,
-          "change": -2,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 8,
-          "hotel": "SL Hotel Myeongdong",
-          "code": "1001929",
-          "city": "Seoul",
-          "prevRank": 15,
-          "change": 7,
-          "isNew": false,
-          "promoPct": 48
-        },
-        {
-          "rank": 9,
-          "hotel": "JeJu Bolton Hotel",
-          "code": "974687",
-          "city": "Jeju City",
-          "prevRank": 3,
-          "change": -6,
-          "isNew": false,
-          "promoPct": 10
-        },
-        {
-          "rank": 10,
-          "hotel": "Fraser Place Namdaemun Seoul",
-          "code": "725676",
-          "city": "Seoul",
-          "prevRank": 19,
-          "change": 9,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 11,
           "hotel": "No.25 Hotel Dongdaemun branch",
           "code": "1001838",
           "city": "Seoul",
-          "prevRank": 17,
+          "prevRank": 11,
           "change": 6,
           "isNew": false,
           "promoPct": null
         },
         {
-          "rank": 12,
-          "hotel": "Raon Stay in Perla",
-          "code": "473542",
-          "city": "Jinju",
-          "prevRank": 26,
-          "change": 14,
+          "rank": 6,
+          "hotel": "Hotel The Designers Jongno",
+          "code": "738639",
+          "city": "Seoul",
+          "prevRank": 39,
+          "change": 33,
           "isNew": false,
-          "promoPct": 13
+          "promoPct": 25
+        },
+        {
+          "rank": 7,
+          "hotel": "Hotel Bernoui Seoul",
+          "code": "857930",
+          "city": "Seoul",
+          "prevRank": 14,
+          "change": 7,
+          "isNew": false,
+          "promoPct": 15
+        },
+        {
+          "rank": 8,
+          "hotel": "Rosana Hotel",
+          "code": "693461",
+          "city": "Seoul",
+          "prevRank": 7,
+          "change": -1,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 9,
+          "hotel": "Sollago Myeongdong Hotel & Residence",
+          "code": "960244",
+          "city": "Seoul",
+          "prevRank": 6,
+          "change": -3,
+          "isNew": false,
+          "promoPct": 59
+        },
+        {
+          "rank": 10,
+          "hotel": "WithStay Hotel",
+          "code": "709523",
+          "city": "Jeju City",
+          "prevRank": 15,
+          "change": 5,
+          "isNew": false,
+          "promoPct": 20
+        },
+        {
+          "rank": 11,
+          "hotel": "Fraser Place Namdaemun Seoul",
+          "code": "725676",
+          "city": "Seoul",
+          "prevRank": 10,
+          "change": -1,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 12,
+          "hotel": "SL Hotel Myeongdong",
+          "code": "1001929",
+          "city": "Seoul",
+          "prevRank": 8,
+          "change": -4,
+          "isNew": false,
+          "promoPct": 48
         },
         {
           "rank": 13,
-          "hotel": "Royal Square Hotel Seoul",
-          "code": "198976",
+          "hotel": "Sotetsu Hotels The Splaisir Seoul Myeongdong",
+          "code": "160465",
           "city": "Seoul",
-          "prevRank": 9,
-          "change": -4,
+          "prevRank": 1,
+          "change": -12,
           "isNew": false,
           "promoPct": 15
         },
         {
           "rank": 14,
-          "hotel": "Hotel Bernoui Seoul",
-          "code": "857930",
+          "hotel": "Hotel Samjung",
+          "code": "344374",
           "city": "Seoul",
-          "prevRank": 4,
-          "change": -10,
+          "prevRank": 31,
+          "change": 17,
           "isNew": false,
-          "promoPct": 15
+          "promoPct": 7
         },
         {
           "rank": 15,
-          "hotel": "WithStay Hotel",
-          "code": "709523",
-          "city": "Jeju City",
-          "prevRank": 76,
-          "change": 61,
-          "isNew": false,
-          "promoPct": 20
-        },
-        {
-          "rank": 16,
-          "hotel": "Shinchon Ever 8 Serviced Residence Seoul",
-          "code": "773940",
-          "city": "Seoul",
-          "prevRank": 10,
-          "change": -6,
-          "isNew": false,
-          "promoPct": 10
-        },
-        {
-          "rank": 17,
-          "hotel": "Seaore Resort",
-          "code": "117699",
-          "city": "Seogwipo",
-          "prevRank": 42,
-          "change": 25,
+          "hotel": "Hoteltour Incheon Airport Hotel&Suite",
+          "code": "756821",
+          "city": "Incheon",
+          "prevRank": 28,
+          "change": 13,
           "isNew": false,
           "promoPct": null
         },
         {
+          "rank": 16,
+          "hotel": "Gloucester Hotel Jeju",
+          "code": "213522",
+          "city": "Jeju City",
+          "prevRank": 27,
+          "change": 11,
+          "isNew": false,
+          "promoPct": 50
+        },
+        {
+          "rank": 17,
+          "hotel": "Hotel Society",
+          "code": "401573",
+          "city": "Busan",
+          "prevRank": 20,
+          "change": 3,
+          "isNew": false,
+          "promoPct": 15
+        },
+        {
           "rank": 18,
-          "hotel": "Marinabay Sokcho Hotel",
-          "code": "886473",
-          "city": "Sokcho",
-          "prevRank": 7,
-          "change": -11,
+          "hotel": "Shinchon Ever 8 Serviced Residence Seoul",
+          "code": "773940",
+          "city": "Seoul",
+          "prevRank": 16,
+          "change": -2,
           "isNew": false,
           "promoPct": 10
         },
         {
           "rank": 19,
-          "hotel": "First Cabin Seoul Myeongdong",
-          "code": "1002096",
-          "city": "Seoul",
-          "prevRank": 47,
-          "change": 28,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 20,
-          "hotel": "Hotel Society",
-          "code": "401573",
-          "city": "Busan",
-          "prevRank": 32,
-          "change": 12,
-          "isNew": false,
-          "promoPct": 15
-        },
-        {
-          "rank": 21,
-          "hotel": "After Chapter Hotel",
-          "code": "1001421",
-          "city": "Busan",
-          "prevRank": 85,
-          "change": 64,
-          "isNew": false,
-          "promoPct": 11
-        },
-        {
-          "rank": 22,
-          "hotel": "JEJU MIRACLE HOTEL",
-          "code": "1001948",
+          "hotel": "JeJu Bolton Hotel",
+          "code": "974687",
           "city": "Jeju City",
-          "prevRank": 39,
-          "change": 17,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 23,
-          "hotel": "Provista Hotel Gangnam",
-          "code": "151154",
-          "city": "Seoul",
-          "prevRank": 16,
-          "change": -7,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 24,
-          "hotel": "HOMES Stay Myeongdong",
-          "code": "908993",
-          "city": "Seoul",
-          "prevRank": 8,
-          "change": -16,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 25,
-          "hotel": "Sokcho I Park Suite Hotel & Residence",
-          "code": "886562",
-          "city": "Sokcho",
-          "prevRank": 57,
-          "change": 32,
-          "isNew": false,
-          "promoPct": 15
-        },
-        {
-          "rank": 26,
-          "hotel": "Tamara Jeju",
-          "code": "679081",
-          "city": "Seogwipo",
-          "prevRank": 35,
-          "change": 9,
-          "isNew": false,
-          "promoPct": 6
-        },
-        {
-          "rank": 27,
-          "hotel": "Gloucester Hotel Jeju",
-          "code": "213522",
-          "city": "Jeju City",
-          "prevRank": 13,
-          "change": -14,
-          "isNew": false,
-          "promoPct": 50
-        },
-        {
-          "rank": 28,
-          "hotel": "Hoteltour Incheon Airport Hotel&Suite",
-          "code": "756821",
-          "city": "Incheon",
-          "prevRank": 216,
-          "change": 188,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 29,
-          "hotel": "Youus Hotel",
-          "code": "886465",
-          "city": "Seogwipo",
-          "prevRank": 20,
-          "change": -9,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 30,
-          "hotel": "Ramada Hotel & Suites by Wyndham Gangwon Pyeongchang",
-          "code": "409897",
-          "city": "Pyeongchang",
-          "prevRank": 25,
-          "change": -5,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 31,
-          "hotel": "Hotel Samjung",
-          "code": "344374",
-          "city": "Seoul",
-          "prevRank": 29,
-          "change": -2,
-          "isNew": false,
-          "promoPct": 7
-        },
-        {
-          "rank": 32,
-          "hotel": "Busan Connect Ocean Hotel",
-          "code": "809241",
-          "city": "Busan",
-          "prevRank": 44,
-          "change": 12,
-          "isNew": false,
-          "promoPct": 16
-        },
-        {
-          "rank": 33,
-          "hotel": "Hotel ZINC",
-          "code": "711876",
-          "city": "Seogwipo",
-          "prevRank": 23,
+          "prevRank": 9,
           "change": -10,
           "isNew": false,
           "promoPct": 10
         },
         {
-          "rank": 34,
+          "rank": 20,
+          "hotel": "JK Blossom Hotel",
+          "code": "284695",
+          "city": "Seoul",
+          "prevRank": 49,
+          "change": 29,
+          "isNew": false,
+          "promoPct": 10
+        },
+        {
+          "rank": 21,
+          "hotel": "Tamara Jeju",
+          "code": "679081",
+          "city": "Seogwipo",
+          "prevRank": 26,
+          "change": 5,
+          "isNew": false,
+          "promoPct": 6
+        },
+        {
+          "rank": 22,
+          "hotel": "Seaore Resort",
+          "code": "117699",
+          "city": "Seogwipo",
+          "prevRank": 17,
+          "change": -5,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 23,
+          "hotel": "Royal Square Hotel Seoul",
+          "code": "198976",
+          "city": "Seoul",
+          "prevRank": 13,
+          "change": -10,
+          "isNew": false,
+          "promoPct": 15
+        },
+        {
+          "rank": 24,
+          "hotel": "Heyy Seogwipo",
+          "code": "394871",
+          "city": "Seogwipo",
+          "prevRank": 36,
+          "change": 12,
+          "isNew": false,
+          "promoPct": 8
+        },
+        {
+          "rank": 25,
+          "hotel": "First Cabin Seoul Myeongdong",
+          "code": "1002096",
+          "city": "Seoul",
+          "prevRank": 19,
+          "change": -6,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 26,
+          "hotel": "Skybay Hotel Gyeongpo",
+          "code": "241059",
+          "city": "Gangneung",
+          "prevRank": 42,
+          "change": 16,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 27,
+          "hotel": "Busan Connect Ocean Hotel",
+          "code": "809241",
+          "city": "Busan",
+          "prevRank": 32,
+          "change": 5,
+          "isNew": false,
+          "promoPct": 16
+        },
+        {
+          "rank": 28,
           "hotel": "Brown Suites Sinchon",
           "code": "1001874",
           "city": "Seoul",
-          "prevRank": 36,
-          "change": 2,
+          "prevRank": 34,
+          "change": 6,
           "isNew": false,
           "promoPct": null
+        },
+        {
+          "rank": 29,
+          "hotel": "After Chapter Hotel",
+          "code": "1001421",
+          "city": "Busan",
+          "prevRank": 21,
+          "change": -8,
+          "isNew": false,
+          "promoPct": 11
+        },
+        {
+          "rank": 30,
+          "hotel": "Best Western Gunsan Hotel",
+          "code": "712868",
+          "city": "Gunsan",
+          "prevRank": 48,
+          "change": 18,
+          "isNew": false,
+          "promoPct": 5
+        },
+        {
+          "rank": 31,
+          "hotel": "Provista Hotel Gangnam",
+          "code": "151154",
+          "city": "Seoul",
+          "prevRank": 23,
+          "change": -8,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 32,
+          "hotel": "Youus Hotel",
+          "code": "886465",
+          "city": "Seogwipo",
+          "prevRank": 29,
+          "change": -3,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 33,
+          "hotel": "Avon Hotel",
+          "code": "105948",
+          "city": "Gunsan",
+          "prevRank": 127,
+          "change": 94,
+          "isNew": false,
+          "promoPct": 10
+        },
+        {
+          "rank": 34,
+          "hotel": "Raon Stay in Perla",
+          "code": "473542",
+          "city": "Jinju",
+          "prevRank": 12,
+          "change": -22,
+          "isNew": false,
+          "promoPct": 13
         },
         {
           "rank": 35,
           "hotel": "Hotel Nongshim",
           "code": "344354",
           "city": "Busan",
-          "prevRank": 24,
-          "change": -11,
+          "prevRank": 37,
+          "change": 2,
           "isNew": false,
           "promoPct": null
         },
@@ -1811,208 +1811,208 @@
           "hotel": "Hound Hotel Busan Station",
           "code": "687083",
           "city": "Busan",
-          "prevRank": 45,
-          "change": 9,
+          "prevRank": 35,
+          "change": -1,
           "isNew": false,
           "promoPct": 14
         },
         {
           "rank": 37,
-          "hotel": "Heyy Seogwipo",
-          "code": "394871",
-          "city": "Seogwipo",
-          "prevRank": 28,
-          "change": -9,
-          "isNew": false,
-          "promoPct": 8
-        },
-        {
-          "rank": 38,
-          "hotel": "Hotel Park Habio",
-          "code": "206390",
-          "city": "Seoul",
-          "prevRank": 59,
-          "change": 21,
+          "hotel": "JEJU MIRACLE HOTEL",
+          "code": "1001948",
+          "city": "Jeju City",
+          "prevRank": 22,
+          "change": -15,
           "isNew": false,
           "promoPct": null
         },
         {
+          "rank": 38,
+          "hotel": "H Avenue Gwangalli Beach",
+          "code": "442536",
+          "city": "Busan",
+          "prevRank": 43,
+          "change": 5,
+          "isNew": false,
+          "promoPct": 7
+        },
+        {
           "rank": 39,
-          "hotel": "Ebenezer Hotel",
-          "code": "886463",
-          "city": "Jeju City",
-          "prevRank": 60,
-          "change": 21,
+          "hotel": "The Four Graces Resort",
+          "code": "860037",
+          "city": "Seogwipo",
+          "prevRank": 52,
+          "change": 13,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 40,
-          "hotel": "Hotel The Designers Jongno",
-          "code": "738639",
-          "city": "Seoul",
-          "prevRank": 50,
-          "change": 10,
+          "hotel": "Green B Hotel Busan Seomyeon",
+          "code": "774492",
+          "city": "Busan",
+          "prevRank": 59,
+          "change": 19,
           "isNew": false,
-          "promoPct": 25
+          "promoPct": 10
         },
         {
           "rank": 41,
-          "hotel": "Skybay Hotel Gyeongpo",
-          "code": "241059",
-          "city": "Gangneung",
-          "prevRank": 41,
-          "change": 0,
+          "hotel": "Hotel Venue G",
+          "code": "142040",
+          "city": "Seoul",
+          "prevRank": 81,
+          "change": 40,
           "isNew": false,
-          "promoPct": null
+          "promoPct": 20
         },
         {
           "rank": 42,
-          "hotel": "Urban Island Hotel",
-          "code": "155046",
-          "city": "Jeju City",
-          "prevRank": 30,
-          "change": -12,
+          "hotel": "Seogwipo KAL Hotel",
+          "code": "146620",
+          "city": "Seogwipo",
+          "prevRank": 45,
+          "change": 3,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 43,
-          "hotel": "H Avenue Gwangalli Beach",
-          "code": "442536",
-          "city": "Busan",
-          "prevRank": 34,
-          "change": -9,
+          "hotel": "Kenny Stay Jeju Mosulpo (Hotel Kenny)",
+          "code": "710138",
+          "city": "Seogwipo",
+          "prevRank": 62,
+          "change": 19,
           "isNew": false,
-          "promoPct": 7
+          "promoPct": 21
         },
         {
           "rank": 44,
-          "hotel": "Hotel Palace Gyeongju",
-          "code": "813517",
-          "city": "Gyeongju",
-          "prevRank": 71,
-          "change": 27,
+          "hotel": "Hotel Bridge Seogwipo",
+          "code": "761405",
+          "city": "Seogwipo",
+          "prevRank": 58,
+          "change": 14,
           "isNew": false,
-          "promoPct": 5
+          "promoPct": 20
         },
         {
           "rank": 45,
+          "hotel": "Ramada By Wyndham Seoul Dongdaemun",
+          "code": "560953",
+          "city": "Seoul",
+          "prevRank": 53,
+          "change": 8,
+          "isNew": false,
+          "promoPct": 29
+        },
+        {
+          "rank": 46,
           "hotel": "Donghae Medical Spa Convention Hotel Gangwondo",
           "code": "886472",
           "city": "Donghae",
-          "prevRank": 101,
-          "change": 56,
+          "prevRank": 46,
+          "change": 0,
           "isNew": false,
           "promoPct": 5
         },
         {
-          "rank": 46,
-          "hotel": "Seogwipo KAL Hotel",
-          "code": "146620",
-          "city": "Seogwipo",
-          "prevRank": 51,
-          "change": 5,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
           "rank": 47,
-          "hotel": "Baiton Hotel Seoul Dongdaemun",
-          "code": "794192",
+          "hotel": "Hotel Arrive Seoul Ful",
+          "code": "1002066",
           "city": "Seoul",
-          "prevRank": 58,
-          "change": 11,
+          "prevRank": 101,
+          "change": 54,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 48,
-          "hotel": "JK Blossom Hotel",
-          "code": "284695",
-          "city": "Seoul",
-          "prevRank": 31,
-          "change": -17,
+          "hotel": "Haeundae Seacloud Hotel Residence",
+          "code": "580498",
+          "city": "Busan",
+          "prevRank": 51,
+          "change": 3,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 49,
+          "hotel": "Marinabay Sokcho Hotel",
+          "code": "886473",
+          "city": "Sokcho",
+          "prevRank": 18,
+          "change": -31,
           "isNew": false,
           "promoPct": 10
         },
         {
-          "rank": 49,
-          "hotel": "Best Western Gunsan Hotel",
-          "code": "712868",
-          "city": "Gunsan",
-          "prevRank": 37,
-          "change": -12,
-          "isNew": false,
-          "promoPct": 5
-        },
-        {
           "rank": 50,
-          "hotel": "Sejong Hotel",
-          "code": "732447",
-          "city": "Seoul",
-          "prevRank": 79,
-          "change": 29,
+          "hotel": "Y Collection by Unboundi Gyeongju",
+          "code": "1001704",
+          "city": "Gyeongju",
+          "prevRank": 68,
+          "change": 18,
           "isNew": false,
-          "promoPct": 65
+          "promoPct": 30
         }
       ],
       "insights": {
         "topHotel": {
-          "hotel": "Sotetsu Hotels The Splaisir Seoul Myeongdong",
+          "hotel": "Roynet Hotel Seoul Mapo",
           "city": "Seoul"
         },
         "topClimber": {
-          "hotel": "Hoteltour Incheon Airport Hotel&Suite",
-          "city": "Incheon",
-          "change": 188
+          "hotel": "Avon Hotel",
+          "city": "Gunsan",
+          "change": 94
         },
         "topFaller": {
-          "hotel": "JK Blossom Hotel",
-          "city": "Seoul",
-          "change": -17
+          "hotel": "Marinabay Sokcho Hotel",
+          "city": "Sokcho",
+          "change": -31
         },
         "newCount": 0,
         "newExample": null,
         "hotCity": {
           "city": "Seoul",
-          "count": 23
+          "count": 22
         },
         "risingCity": {
           "city": "Seoul",
-          "count": 13,
-          "up": 166
+          "count": 12,
+          "up": 204
         },
-        "climbCount": 28,
-        "fallCount": 21,
+        "climbCount": 31,
+        "fallCount": 17,
         "actions": [
           {
             "key": "recRisingCity",
             "p": {
               "city": "Seoul",
-              "n": 13
+              "n": 12
             }
           },
           {
             "key": "recClimber",
             "p": {
-              "hotel": "Hoteltour Incheon Airport Hotel&Suite",
-              "city": "Incheon",
-              "n": 188
+              "hotel": "Avon Hotel",
+              "city": "Gunsan",
+              "n": 94
             }
           },
           {
             "key": "recHotCity",
             "p": {
               "city": "Seoul",
-              "n": 23
+              "n": 22
             }
           },
           {
             "key": "recFaller",
             "p": {
-              "hotel": "JK Blossom Hotel",
-              "n": 17
+              "hotel": "Marinabay Sokcho Hotel",
+              "n": 31
             }
           }
         ]
@@ -2024,26 +2024,26 @@
           "prevRank": 1,
           "change": 0,
           "isNew": false,
-          "share": 52.6,
-          "hotels": 23
+          "share": 53.9,
+          "hotels": 22
         },
         {
           "rank": 2,
-          "city": "Jeju City",
-          "prevRank": 2,
-          "change": 0,
+          "city": "Busan",
+          "prevRank": 3,
+          "change": 1,
           "isNew": false,
-          "share": 11.4,
-          "hotels": 6
+          "share": 10.4,
+          "hotels": 8
         },
         {
           "rank": 3,
-          "city": "Busan",
-          "prevRank": 3,
-          "change": 0,
+          "city": "Jeju City",
+          "prevRank": 2,
+          "change": -1,
           "isNew": false,
-          "share": 9.4,
-          "hotels": 6
+          "share": 9.6,
+          "hotels": 4
         },
         {
           "rank": 4,
@@ -2051,149 +2051,149 @@
           "prevRank": 4,
           "change": 0,
           "isNew": false,
-          "share": 8,
-          "hotels": 6
+          "share": 9,
+          "hotels": 8
         },
         {
           "rank": 5,
-          "city": "Sokcho",
-          "prevRank": 5,
-          "change": 0,
-          "isNew": false,
-          "share": 3,
-          "hotels": 2
-        },
-        {
-          "rank": 6,
-          "city": "Jinju",
+          "city": "Incheon",
           "prevRank": 8,
-          "change": 2,
+          "change": 3,
           "isNew": false,
           "share": 2.1,
           "hotels": 1
         },
         {
-          "rank": 7,
-          "city": "Yeosu",
-          "prevRank": 7,
-          "change": 0,
+          "rank": 6,
+          "city": "Gunsan",
+          "prevRank": 13,
+          "change": 7,
           "isNew": false,
-          "share": 1.6,
-          "hotels": 0
+          "share": 2,
+          "hotels": 2
+        },
+        {
+          "rank": 7,
+          "city": "Gyeongju",
+          "prevRank": 10,
+          "change": 3,
+          "isNew": false,
+          "share": 1.5,
+          "hotels": 1
         },
         {
           "rank": 8,
-          "city": "Incheon",
-          "prevRank": 13,
-          "change": 5,
+          "city": "Jinju",
+          "prevRank": 6,
+          "change": -2,
           "isNew": false,
           "share": 1.4,
           "hotels": 1
         },
         {
           "rank": 9,
-          "city": "Pyeongchang",
-          "prevRank": 6,
-          "change": -3,
+          "city": "Gangneung",
+          "prevRank": 12,
+          "change": 3,
           "isNew": false,
           "share": 1.3,
           "hotels": 1
         },
         {
           "rank": 10,
-          "city": "Gyeongju",
-          "prevRank": 11,
-          "change": 1,
-          "isNew": false,
-          "share": 1.3,
-          "hotels": 1
-        },
-        {
-          "rank": 11,
-          "city": "Donghae",
-          "prevRank": 16,
-          "change": 5,
+          "city": "Sokcho",
+          "prevRank": 5,
+          "change": -5,
           "isNew": false,
           "share": 1.2,
           "hotels": 1
         },
         {
-          "rank": 12,
-          "city": "Gangneung",
-          "prevRank": 9,
-          "change": -3,
+          "rank": 11,
+          "city": "Yeosu",
+          "prevRank": 7,
+          "change": -4,
           "isNew": false,
-          "share": 1,
+          "share": 1.2,
+          "hotels": 0
+        },
+        {
+          "rank": 12,
+          "city": "Donghae",
+          "prevRank": 11,
+          "change": -1,
+          "isNew": false,
+          "share": 0.9,
           "hotels": 1
         },
         {
           "rank": 13,
-          "city": "Gunsan",
-          "prevRank": 10,
-          "change": -3,
+          "city": "Chuncheon",
+          "prevRank": 14,
+          "change": 1,
           "isNew": false,
           "share": 0.8,
-          "hotels": 1
+          "hotels": 0
         },
         {
           "rank": 14,
-          "city": "Chuncheon",
-          "prevRank": 15,
-          "change": 1,
+          "city": "Daegu",
+          "prevRank": 17,
+          "change": 3,
           "isNew": false,
           "share": 0.6,
           "hotels": 0
         },
         {
           "rank": 15,
-          "city": "Gimpo",
-          "prevRank": 19,
-          "change": 4,
+          "city": "Taebaek",
+          "prevRank": 21,
+          "change": 6,
           "isNew": false,
-          "share": 0.6,
+          "share": 0.5,
           "hotels": 0
         },
         {
           "rank": 16,
-          "city": "Daejeon",
-          "prevRank": 32,
-          "change": 16,
+          "city": "Yangyang",
+          "prevRank": 34,
+          "change": 18,
           "isNew": false,
           "share": 0.3,
           "hotels": 0
         },
         {
           "rank": 17,
-          "city": "Daegu",
-          "prevRank": 12,
-          "change": -5,
+          "city": "Asan",
+          "prevRank": 24,
+          "change": 7,
           "isNew": false,
-          "share": 0.3,
+          "share": 0.2,
           "hotels": 0
         },
         {
           "rank": 18,
-          "city": "Hoengseong",
+          "city": "Suwon",
           "prevRank": 27,
           "change": 9,
           "isNew": false,
-          "share": 0.3,
+          "share": 0.2,
           "hotels": 0
         },
         {
           "rank": 19,
-          "city": "Goyang",
-          "prevRank": 18,
-          "change": -1,
+          "city": "Pohang",
+          "prevRank": 25,
+          "change": 6,
           "isNew": false,
           "share": 0.2,
           "hotels": 0
         },
         {
           "rank": 20,
-          "city": "Ulsan",
-          "prevRank": 38,
-          "change": 18,
+          "city": "Namyangju",
+          "prevRank": 26,
+          "change": 6,
           "isNew": false,
           "share": 0.2,
           "hotels": 0
@@ -2202,28 +2202,24 @@
       "seasonality": {
         "checkinMonths": [
           {
-            "month": "2026-11",
-            "pct": 7.5
-          },
-          {
             "month": "2026-12",
-            "pct": 64.9
+            "pct": 67.4
           },
           {
             "month": "2027-01",
-            "pct": 14.9
+            "pct": 19.2
           },
           {
             "month": "2027-02",
-            "pct": 5.8
+            "pct": 5.5
           },
           {
             "month": "2027-03",
-            "pct": 2.9
+            "pct": 3
           },
           {
             "month": "2027-04",
-            "pct": 1.1
+            "pct": 1.7
           },
           {
             "month": "2027-05",
@@ -2231,11 +2227,11 @@
           },
           {
             "month": "2027-06",
-            "pct": 1
+            "pct": 1.4
           },
           {
             "month": "2027-07",
-            "pct": 0.3
+            "pct": 0.1
           },
           {
             "month": "2027-08",
@@ -2243,85 +2239,89 @@
           },
           {
             "month": "2027-09",
-            "pct": 0.2
+            "pct": 0.1
           },
           {
             "month": "2027-10",
             "pct": 0.1
+          },
+          {
+            "month": "2027-11",
+            "pct": 0
           }
         ],
         "losDist": [
           {
             "nights": "1",
-            "pct": 54.2
+            "pct": 53.1
           },
           {
             "nights": "2",
-            "pct": 22.9
+            "pct": 23.5
           },
           {
             "nights": "3",
-            "pct": 12.2
+            "pct": 11.9
           },
           {
             "nights": "4+",
-            "pct": 10.7
+            "pct": 11.5
           }
         ],
         "leadDist": [
           {
             "band": "<7",
-            "pct": 35.2
+            "pct": 34.7
           },
           {
             "band": "7-14",
-            "pct": 13.2
+            "pct": 16.7
           },
           {
             "band": "15-30",
-            "pct": 24.3
+            "pct": 22.7
           },
           {
             "band": "31-60",
-            "pct": 14
+            "pct": 14.3
           },
           {
             "band": "60+",
-            "pct": 13.3
+            "pct": 11.5
           }
         ],
         "dowDist": [
           {
             "dow": 0,
-            "pct": 13
+            "pct": 14.1
           },
           {
             "dow": 1,
-            "pct": 11.4
+            "pct": 11.3
           },
           {
             "dow": 2,
-            "pct": 10.4
+            "pct": 11.7
           },
           {
             "dow": 3,
-            "pct": 12.8
+            "pct": 11.2
           },
           {
             "dow": 4,
-            "pct": 14.2
+            "pct": 14
           },
           {
             "dow": 5,
-            "pct": 19.2
+            "pct": 20
           },
           {
             "dow": 6,
-            "pct": 19.1
+            "pct": 17.8
           }
         ],
-        "avgLeadDays": 28,
-        "avgLOS": 1.9
+        "avgLeadDays": 27,
+        "avgLOS": 2
       },
       "promotions": [
         {
@@ -61904,15 +61904,17 @@
       },
       "total": 50,
       "cities": [
-        "Cam Lam",
-        "Can Tho",
-        "Con Son",
+        "Bien Hoa",
+        "Da Lat",
         "Da Nang",
+        "Dong Hoi",
+        "Hai Duong",
         "Hanoi",
         "Ho Chi Minh City",
+        "Hoa Lu",
         "Hoi An",
+        "My Tho",
         "Nha Trang",
-        "Phan Thiet",
         "Phu Quoc",
         "Sa Pa",
         "Tuy Hoa",
@@ -61921,31 +61923,31 @@
       "hotels": [
         {
           "rank": 1,
-          "hotel": "Grand Signature by M Village Resort Hoi An, a brand of Modern Village Lifestyle",
-          "code": "1001659",
-          "city": "Hoi An",
-          "prevRank": 5,
-          "change": 4,
+          "hotel": "Grand Ocean Bay Resort Phu Quoc",
+          "code": "985239",
+          "city": "Phu Quoc",
+          "prevRank": 6,
+          "change": 5,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 2,
-          "hotel": "Worldhotels Long Beach Resort Phu Quoc",
-          "code": "1001977",
-          "city": "Phu Quoc",
-          "prevRank": 91,
-          "change": 89,
+          "hotel": "Seaesta Hotel Nha Trang",
+          "code": "886622",
+          "city": "Nha Trang",
+          "prevRank": 3,
+          "change": 1,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 3,
-          "hotel": "Seaesta Hotel Nha Trang",
-          "code": "886622",
-          "city": "Nha Trang",
-          "prevRank": 3,
-          "change": 0,
+          "hotel": "Terra Boutique Hotel",
+          "code": "139868",
+          "city": "Da Nang",
+          "prevRank": 5,
+          "change": 2,
           "isNew": false,
           "promoPct": null
         },
@@ -61954,531 +61956,528 @@
           "hotel": "Maple Hotel & Apartment",
           "code": "215829",
           "city": "Nha Trang",
-          "prevRank": 7,
-          "change": 3,
+          "prevRank": 4,
+          "change": 0,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 5,
-          "hotel": "Terra Boutique Hotel",
-          "code": "139868",
-          "city": "Da Nang",
-          "prevRank": 224,
-          "change": 219,
+          "hotel": "M Village Resort Riverbeach Hoi An, a brand of Modern Village Lifestyle",
+          "code": "1002008",
+          "city": "Hoi An",
+          "prevRank": 30,
+          "change": 25,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 6,
-          "hotel": "Grand Ocean Bay Resort Phu Quoc",
-          "code": "985239",
-          "city": "Phu Quoc",
-          "prevRank": 2,
-          "change": -4,
+          "hotel": "Saigon Hotel",
+          "code": "445993",
+          "city": "Ho Chi Minh City",
+          "prevRank": 17,
+          "change": 11,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 7,
-          "hotel": "Moire Hoi An, Vignette Collection by IHG",
-          "code": "1001529",
-          "city": "Hoi An",
-          "prevRank": 104,
-          "change": 97,
+          "hotel": "T-Ritz Saigon Hotel & Apartment",
+          "code": "1001205",
+          "city": "Ho Chi Minh City",
+          "prevRank": 25,
+          "change": 18,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 8,
-          "hotel": "Atlantic Nha Trang Hotel",
-          "code": "396775",
+          "hotel": "Muong Thanh Luxury Khanh Hoa Hotel",
+          "code": "389454",
           "city": "Nha Trang",
-          "prevRank": 28,
-          "change": 20,
+          "prevRank": 353,
+          "change": 345,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 9,
-          "hotel": "Tom Hill Boutique Wellness Resort",
-          "code": "306035",
-          "city": "Phu Quoc",
-          "prevRank": 1,
-          "change": -8,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 10,
-          "hotel": "Joville Hotel Sapa",
-          "code": "982788",
-          "city": "Sa Pa",
-          "prevRank": 11,
-          "change": 1,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 11,
-          "hotel": "Melia Vinpearl Danang Riverfront",
-          "code": "298621",
-          "city": "Da Nang",
-          "prevRank": 6,
-          "change": -5,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 12,
-          "hotel": "Adamas Boutique Hotel Nha Trang",
-          "code": "1000113",
-          "city": "Nha Trang",
-          "prevRank": 24,
-          "change": 12,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 13,
-          "hotel": "Nagar Hotel Nha Trang",
-          "code": "288294",
-          "city": "Nha Trang",
-          "prevRank": 4,
-          "change": -9,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 14,
-          "hotel": "22Land Residence Hotel & Spa 71 Hang Bong Hoan Kiem",
-          "code": "770847",
-          "city": "Hanoi",
-          "prevRank": 9,
-          "change": -5,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 15,
-          "hotel": "InterContinental Residences Nha Trang",
-          "code": "1001203",
-          "city": "Nha Trang",
-          "prevRank": null,
-          "change": null,
-          "isNew": true,
-          "promoPct": null
-        },
-        {
-          "rank": 16,
-          "hotel": "Night Sea Hotel",
-          "code": "705669",
-          "city": "Phu Quoc",
-          "prevRank": 30,
-          "change": 14,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 17,
-          "hotel": "Saigon Hotel",
-          "code": "445993",
-          "city": "Ho Chi Minh City",
-          "prevRank": 27,
-          "change": 10,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 18,
-          "hotel": "Rex Hotel Saigon",
-          "code": "606114",
-          "city": "Ho Chi Minh City",
-          "prevRank": 10,
-          "change": -8,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 19,
-          "hotel": "Havana Nha Trang Hotel",
-          "code": "176187",
-          "city": "Nha Trang",
-          "prevRank": 54,
-          "change": 35,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 20,
-          "hotel": "Wyndham Royal Beachfront Resort & Spa Hoi An Danang",
-          "code": "886508",
-          "city": "Hoi An",
-          "prevRank": 36,
-          "change": 16,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 21,
-          "hotel": "Signature by M Village Hotel Hoi An, a branch of Modern Village Lifestyle",
-          "code": "1001966",
-          "city": "Hoi An",
-          "prevRank": 12,
-          "change": -9,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 22,
-          "hotel": "Hoang Ngoc Beach Resort",
-          "code": "145392",
-          "city": "Phan Thiet",
-          "prevRank": 41,
-          "change": 19,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 23,
-          "hotel": "Edele Hotel",
-          "code": "847888",
-          "city": "Nha Trang",
-          "prevRank": 244,
-          "change": 221,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 24,
-          "hotel": "Army Hotel",
-          "code": "134035",
-          "city": "Hanoi",
-          "prevRank": 37,
-          "change": 13,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 25,
-          "hotel": "T-Ritz Saigon Hotel & Apartment",
-          "code": "1001205",
-          "city": "Ho Chi Minh City",
-          "prevRank": 26,
-          "change": 1,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 26,
           "hotel": "Sapa Highland Resort & Spa",
           "code": "201902",
           "city": "Sa Pa",
-          "prevRank": 61,
-          "change": 35,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 27,
-          "hotel": "Hotel Nikko Saigon",
-          "code": "586543",
-          "city": "Ho Chi Minh City",
-          "prevRank": 23,
-          "change": -4,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 28,
-          "hotel": "SUZU Saigon Hotel",
-          "code": "1001184",
-          "city": "Ho Chi Minh City",
-          "prevRank": 47,
-          "change": 19,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 29,
-          "hotel": "Reyna Hotel Hanoi",
-          "code": "554765",
-          "city": "Hanoi",
-          "prevRank": 126,
-          "change": 97,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 30,
-          "hotel": "M Village Resort Riverbeach Hoi An, a brand of Modern Village Lifestyle",
-          "code": "1002008",
-          "city": "Hoi An",
-          "prevRank": 14,
-          "change": -16,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 31,
-          "hotel": "Annova Nha Trang Hotel",
-          "code": "897734",
-          "city": "Nha Trang",
-          "prevRank": 118,
-          "change": 87,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 32,
-          "hotel": "Cat Cat Galerie d'Art Hotel",
-          "code": "1001332",
-          "city": "Sa Pa",
-          "prevRank": 75,
-          "change": 43,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 33,
-          "hotel": "22Housing Lake View Residence",
-          "code": "983131",
-          "city": "Hanoi",
-          "prevRank": 99,
-          "change": 66,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 34,
-          "hotel": "TUI BLUE Han River",
-          "code": "1001973",
-          "city": "Da Nang",
-          "prevRank": 44,
-          "change": 10,
-          "isNew": false,
-          "promoPct": null
-        },
-        {
-          "rank": 35,
-          "hotel": "Mai House Saigon Hotel",
-          "code": "452660",
-          "city": "Ho Chi Minh City",
-          "prevRank": 52,
+          "prevRank": 26,
           "change": 17,
           "isNew": false,
           "promoPct": null
         },
         {
-          "rank": 36,
-          "hotel": "Seana Hotel Nha Trang",
-          "code": "523396",
-          "city": "Nha Trang",
-          "prevRank": 182,
-          "change": 146,
+          "rank": 10,
+          "hotel": "Grand Signature by M Village Resort Hoi An, a brand of Modern Village Lifestyle",
+          "code": "1001659",
+          "city": "Hoi An",
+          "prevRank": 1,
+          "change": -9,
           "isNew": false,
           "promoPct": null
         },
         {
-          "rank": 37,
-          "hotel": "Liberty Hotel Saigon Greenview",
-          "code": "164276",
-          "city": "Ho Chi Minh City",
-          "prevRank": 100,
-          "change": 63,
+          "rank": 11,
+          "hotel": "Havana Nha Trang Hotel",
+          "code": "176187",
+          "city": "Nha Trang",
+          "prevRank": 19,
+          "change": 8,
           "isNew": false,
           "promoPct": null
         },
         {
-          "rank": 38,
-          "hotel": "The Time Hotel Nha Trang",
-          "code": "576578",
-          "city": "Nha Trang",
-          "prevRank": 39,
+          "rank": 12,
+          "hotel": "Tom Hill Boutique Wellness Resort",
+          "code": "306035",
+          "city": "Phu Quoc",
+          "prevRank": 9,
+          "change": -3,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 13,
+          "hotel": "22Land Residence Hotel & Spa 71 Hang Bong Hoan Kiem",
+          "code": "770847",
+          "city": "Hanoi",
+          "prevRank": 14,
           "change": 1,
           "isNew": false,
           "promoPct": null
         },
         {
-          "rank": 39,
+          "rank": 14,
+          "hotel": "Signature by M Village Hotel Hoi An, a branch of Modern Village Lifestyle",
+          "code": "1001966",
+          "city": "Hoi An",
+          "prevRank": 22,
+          "change": 8,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 15,
+          "hotel": "Melia Vinpearl Quang Binh",
+          "code": "349367",
+          "city": "Dong Hoi",
+          "prevRank": 66,
+          "change": 51,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 16,
+          "hotel": "Cat Cat Galerie d'Art Hotel",
+          "code": "1001332",
+          "city": "Sa Pa",
+          "prevRank": 33,
+          "change": 17,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 17,
+          "hotel": "CN Palace Boutique Hotel & Spa",
+          "code": "464470",
+          "city": "Da Nang",
+          "prevRank": 80,
+          "change": 63,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 18,
+          "hotel": "Tan Son Nhat Saigon Hotel",
+          "code": "687645",
+          "city": "Ho Chi Minh City",
+          "prevRank": 51,
+          "change": 33,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 19,
+          "hotel": "Night Sea Hotel",
+          "code": "705669",
+          "city": "Phu Quoc",
+          "prevRank": 16,
+          "change": -3,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 20,
+          "hotel": "InterContinental Residences Nha Trang",
+          "code": "1001203",
+          "city": "Nha Trang",
+          "prevRank": 15,
+          "change": -5,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 21,
+          "hotel": "SUZU Saigon Hotel",
+          "code": "1001184",
+          "city": "Ho Chi Minh City",
+          "prevRank": 28,
+          "change": 7,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 22,
+          "hotel": "Army Hotel",
+          "code": "134035",
+          "city": "Hanoi",
+          "prevRank": 24,
+          "change": 2,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 23,
+          "hotel": "Majestic Premium Hotel",
+          "code": "290571",
+          "city": "Nha Trang",
+          "prevRank": 170,
+          "change": 147,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 24,
+          "hotel": "Nice Dream Dalat Hotel",
+          "code": "174427",
+          "city": "Da Lat",
+          "prevRank": 60,
+          "change": 36,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 25,
+          "hotel": "Joville Hotel Sapa",
+          "code": "982788",
+          "city": "Sa Pa",
+          "prevRank": 10,
+          "change": -15,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 26,
+          "hotel": "SK Legend Vung Tau Hotel",
+          "code": "886616",
+          "city": "Vung Tau",
+          "prevRank": 199,
+          "change": 173,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 27,
+          "hotel": "CEREJA Hotel & Resort Da Lat",
+          "code": "389744",
+          "city": "Da Lat",
+          "prevRank": 200,
+          "change": 173,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 28,
+          "hotel": "Yen Boutique Apartments",
+          "code": "978987",
+          "city": "Hanoi",
+          "prevRank": 137,
+          "change": 109,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 29,
+          "hotel": "Nagar Hotel Nha Trang",
+          "code": "288294",
+          "city": "Nha Trang",
+          "prevRank": 13,
+          "change": -16,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 30,
+          "hotel": "Nam Cuong Hai Duong Hotel",
+          "code": "1001338",
+          "city": "Hai Duong",
+          "prevRank": 139,
+          "change": 109,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 31,
+          "hotel": "Olalani Resort and Condotel",
+          "code": "705080",
+          "city": "Da Nang",
+          "prevRank": 148,
+          "change": 117,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 32,
+          "hotel": "Bcons PS Bien Hoa",
+          "code": "1001030",
+          "city": "Bien Hoa",
+          "prevRank": 283,
+          "change": 251,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 33,
           "hotel": "Avanti Boutique Hotel",
           "code": "486741",
           "city": "Ho Chi Minh City",
-          "prevRank": 185,
-          "change": 146,
+          "prevRank": 38,
+          "change": 5,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 34,
+          "hotel": "Annova Nha Trang Hotel",
+          "code": "897734",
+          "city": "Nha Trang",
+          "prevRank": 31,
+          "change": -3,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 35,
+          "hotel": "Liberty Hotel Saigon Greenview",
+          "code": "164276",
+          "city": "Ho Chi Minh City",
+          "prevRank": 37,
+          "change": 2,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 36,
+          "hotel": "Rosa Alba Resort & Villas Tuy Hoa",
+          "code": "389883",
+          "city": "Tuy Hoa",
+          "prevRank": 46,
+          "change": 10,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 37,
+          "hotel": "Rex Hotel Saigon",
+          "code": "606114",
+          "city": "Ho Chi Minh City",
+          "prevRank": 18,
+          "change": -19,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 38,
+          "hotel": "InterContinental Nha Trang, an IHG Hotel",
+          "code": "654455",
+          "city": "Nha Trang",
+          "prevRank": 56,
+          "change": 18,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 39,
+          "hotel": "Wyndham Royal Beachfront Resort & Spa Hoi An Danang",
+          "code": "886508",
+          "city": "Hoi An",
+          "prevRank": 20,
+          "change": -19,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 40,
-          "hotel": "The Secret Con Dao",
-          "code": "650607",
-          "city": "Con Son",
-          "prevRank": 243,
-          "change": 203,
+          "hotel": "Emeralda Resort Tam Coc",
+          "code": "896487",
+          "city": "Hoa Lu",
+          "prevRank": 53,
+          "change": 13,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 41,
-          "hotel": "Soho Boutique Hotel Danang",
-          "code": "247930",
-          "city": "Da Nang",
-          "prevRank": 17,
-          "change": -24,
+          "hotel": "Oscar Saigon Hotel",
+          "code": "209006",
+          "city": "Ho Chi Minh City",
+          "prevRank": 149,
+          "change": 108,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 42,
-          "hotel": "Duyen Ha Resort Cam Ranh",
-          "code": "195247",
-          "city": "Cam Lam",
-          "prevRank": 133,
-          "change": 91,
+          "hotel": "V-Hotel",
+          "code": "995726",
+          "city": "Da Nang",
+          "prevRank": 263,
+          "change": 221,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 43,
-          "hotel": "Rosa Alba Resort & Villas Tuy Hoa",
-          "code": "389883",
-          "city": "Tuy Hoa",
-          "prevRank": 84,
-          "change": 41,
+          "hotel": "Central Plaza Hotel My Tho",
+          "code": "1001187",
+          "city": "My Tho",
+          "prevRank": 76,
+          "change": 33,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 44,
-          "hotel": "Azalea Sapa Hotel",
-          "code": "1001373",
-          "city": "Sa Pa",
-          "prevRank": 129,
-          "change": 85,
+          "hotel": "Melia Vinpearl Danang Riverfront",
+          "code": "298621",
+          "city": "Da Nang",
+          "prevRank": 12,
+          "change": -32,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 45,
-          "hotel": "22Land Lake View Hotel",
-          "code": "848249",
-          "city": "Hanoi",
-          "prevRank": 67,
-          "change": 22,
+          "hotel": "M Village Premier Hotel Xuan Huong Lakeside, a brand of Modern Village Lifestyle",
+          "code": "1002007",
+          "city": "Da Lat",
+          "prevRank": 267,
+          "change": 222,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 46,
-          "hotel": "Diamond Westlake Suites",
-          "code": "839743",
-          "city": "Hanoi",
-          "prevRank": 80,
-          "change": 34,
+          "hotel": "Paracel Danang Hotel",
+          "code": "184640",
+          "city": "Da Nang",
+          "prevRank": 107,
+          "change": 61,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 47,
-          "hotel": "Wise Stay Panorama Condotel",
-          "code": "577974",
+          "hotel": "Seana Hotel Nha Trang",
+          "code": "523396",
           "city": "Nha Trang",
-          "prevRank": 103,
-          "change": 56,
+          "prevRank": 36,
+          "change": -11,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 48,
-          "hotel": "Charmant Suites a Boutique Hotel Can Tho",
-          "code": "1001276",
-          "city": "Can Tho",
-          "prevRank": 183,
-          "change": 135,
+          "hotel": "Gonsala Hotel Nha Trang",
+          "code": "545466",
+          "city": "Nha Trang",
+          "prevRank": 112,
+          "change": 64,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 49,
-          "hotel": "Tan Son Nhat Saigon Hotel",
-          "code": "687645",
-          "city": "Ho Chi Minh City",
-          "prevRank": 29,
-          "change": -20,
+          "hotel": "SUN RESIDENCES Managed by 22 Land Hospitality",
+          "code": "1001261",
+          "city": "Hanoi",
+          "prevRank": 173,
+          "change": 124,
           "isNew": false,
           "promoPct": null
         },
         {
           "rank": 50,
-          "hotel": "Golden Era Hotel (Vung Tau RIVA Hotel)",
-          "code": "433310",
-          "city": "Vung Tau",
-          "prevRank": 32,
-          "change": -18,
+          "hotel": "Legacy Hoi An Resort",
+          "code": "699970",
+          "city": "Hoi An",
+          "prevRank": 82,
+          "change": 32,
           "isNew": false,
           "promoPct": null
         }
       ],
       "insights": {
         "topHotel": {
-          "hotel": "Grand Signature by M Village Resort Hoi An, a brand of Modern Village Lifestyle",
-          "city": "Hoi An"
+          "hotel": "Grand Ocean Bay Resort Phu Quoc",
+          "city": "Phu Quoc"
         },
         "topClimber": {
-          "hotel": "Edele Hotel",
+          "hotel": "Muong Thanh Luxury Khanh Hoa Hotel",
           "city": "Nha Trang",
-          "change": 221
+          "change": 345
         },
         "topFaller": {
-          "hotel": "Soho Boutique Hotel Danang",
+          "hotel": "Melia Vinpearl Danang Riverfront",
           "city": "Da Nang",
-          "change": -24
+          "change": -32
         },
-        "newCount": 1,
-        "newExample": {
-          "hotel": "InterContinental Residences Nha Trang",
-          "city": "Nha Trang"
-        },
+        "newCount": 0,
+        "newExample": null,
         "hotCity": {
           "city": "Nha Trang",
-          "count": 12
+          "count": 11
         },
         "risingCity": {
-          "city": "Nha Trang",
-          "count": 9,
-          "up": 581
+          "city": "Ho Chi Minh City",
+          "count": 7,
+          "up": 184
         },
-        "climbCount": 36,
-        "fallCount": 12,
+        "climbCount": 38,
+        "fallCount": 11,
         "actions": [
           {
             "key": "recRisingCity",
             "p": {
-              "city": "Nha Trang",
-              "n": 9
+              "city": "Ho Chi Minh City",
+              "n": 7
             }
           },
           {
             "key": "recClimber",
             "p": {
-              "hotel": "Edele Hotel",
+              "hotel": "Muong Thanh Luxury Khanh Hoa Hotel",
               "city": "Nha Trang",
-              "n": 221
-            }
-          },
-          {
-            "key": "recNew",
-            "p": {
-              "n": 1,
-              "hotel": "InterContinental Residences Nha Trang"
+              "n": 345
             }
           },
           {
             "key": "recHotCity",
             "p": {
               "city": "Nha Trang",
-              "n": 12
+              "n": 11
+            }
+          },
+          {
+            "key": "recFaller",
+            "p": {
+              "hotel": "Melia Vinpearl Danang Riverfront",
+              "n": 32
             }
           }
         ]
@@ -62490,8 +62489,8 @@
           "prevRank": 1,
           "change": 0,
           "isNew": false,
-          "share": 20.1,
-          "hotels": 12
+          "share": 18.8,
+          "hotels": 11
         },
         {
           "rank": 2,
@@ -62499,8 +62498,8 @@
           "prevRank": 2,
           "change": 0,
           "isNew": false,
-          "share": 13,
-          "hotels": 9
+          "share": 14.4,
+          "hotels": 8
         },
         {
           "rank": 3,
@@ -62508,212 +62507,204 @@
           "prevRank": 3,
           "change": 0,
           "isNew": false,
-          "share": 12,
-          "hotels": 6
+          "share": 10.6,
+          "hotels": 4
         },
         {
           "rank": 4,
-          "city": "Hoi An",
-          "prevRank": 5,
-          "change": 1,
+          "city": "Da Nang",
+          "prevRank": 6,
+          "change": 2,
           "isNew": false,
-          "share": 10.4,
-          "hotels": 5
+          "share": 8.6,
+          "hotels": 6
         },
         {
           "rank": 5,
-          "city": "Phu Quoc",
+          "city": "Hoi An",
           "prevRank": 4,
           "change": -1,
           "isNew": false,
-          "share": 8.9,
-          "hotels": 4
+          "share": 8.5,
+          "hotels": 5
         },
         {
           "rank": 6,
-          "city": "Da Nang",
-          "prevRank": 6,
-          "change": 0,
+          "city": "Da Lat",
+          "prevRank": 8,
+          "change": 2,
           "isNew": false,
-          "share": 8.3,
-          "hotels": 4
+          "share": 8.1,
+          "hotels": 3
         },
         {
           "rank": 7,
-          "city": "Sa Pa",
-          "prevRank": 8,
-          "change": 1,
+          "city": "Phu Quoc",
+          "prevRank": 5,
+          "change": -2,
           "isNew": false,
-          "share": 5.9,
-          "hotels": 4
+          "share": 7.6,
+          "hotels": 3
         },
         {
           "rank": 8,
-          "city": "Da Lat",
+          "city": "Sa Pa",
           "prevRank": 7,
           "change": -1,
           "isNew": false,
-          "share": 5.6,
-          "hotels": 0
+          "share": 6.1,
+          "hotels": 3
         },
         {
           "rank": 9,
-          "city": "Phan Thiet",
-          "prevRank": 9,
-          "change": 0,
-          "isNew": false,
-          "share": 2.1,
-          "hotels": 1
-        },
-        {
-          "rank": 10,
           "city": "Ha Long",
-          "prevRank": 11,
+          "prevRank": 10,
           "change": 1,
           "isNew": false,
-          "share": 2,
+          "share": 2.1,
           "hotels": 0
         },
         {
-          "rank": 11,
-          "city": "Quy Nhon",
+          "rank": 10,
+          "city": "Vung Tau",
           "prevRank": 12,
-          "change": 1,
+          "change": 2,
           "isNew": false,
-          "share": 1.6,
+          "share": 1.8,
+          "hotels": 1
+        },
+        {
+          "rank": 11,
+          "city": "Phan Thiet",
+          "prevRank": 9,
+          "change": -2,
+          "isNew": false,
+          "share": 1.1,
           "hotels": 0
         },
         {
           "rank": 12,
-          "city": "Vung Tau",
-          "prevRank": 10,
-          "change": -2,
+          "city": "Thu Dau Mot",
+          "prevRank": 14,
+          "change": 2,
           "isNew": false,
-          "share": 1.5,
-          "hotels": 1
+          "share": 1.1,
+          "hotels": 0
         },
         {
           "rank": 13,
-          "city": "Cam Lam",
-          "prevRank": 17,
-          "change": 4,
+          "city": "Dong Hoi",
+          "prevRank": 19,
+          "change": 6,
           "isNew": false,
           "share": 1.1,
           "hotels": 1
         },
         {
           "rank": 14,
-          "city": "Thu Dau Mot",
-          "prevRank": 15,
-          "change": 1,
+          "city": "Quy Nhon",
+          "prevRank": 11,
+          "change": -3,
+          "isNew": false,
+          "share": 1,
+          "hotels": 0
+        },
+        {
+          "rank": 15,
+          "city": "Xuyen Moc",
+          "prevRank": 17,
+          "change": 2,
           "isNew": false,
           "share": 0.9,
           "hotels": 0
         },
         {
-          "rank": 15,
-          "city": "Can Tho",
-          "prevRank": 16,
-          "change": 1,
+          "rank": 16,
+          "city": "Cam Lam",
+          "prevRank": 13,
+          "change": -3,
+          "isNew": false,
+          "share": 0.8,
+          "hotels": 0
+        },
+        {
+          "rank": 17,
+          "city": "My Tho",
+          "prevRank": 21,
+          "change": 4,
           "isNew": false,
           "share": 0.8,
           "hotels": 1
         },
         {
-          "rank": 16,
-          "city": "Con Son",
-          "prevRank": 33,
-          "change": 17,
-          "isNew": false,
-          "share": 0.5,
-          "hotels": 1
-        },
-        {
-          "rank": 17,
-          "city": "Xuyen Moc",
-          "prevRank": 26,
-          "change": 9,
-          "isNew": false,
-          "share": 0.5,
-          "hotels": 0
-        },
-        {
           "rank": 18,
-          "city": "Tuy Hoa",
-          "prevRank": 23,
-          "change": 5,
+          "city": "Bien Hoa",
+          "prevRank": 29,
+          "change": 11,
           "isNew": false,
-          "share": 0.5,
+          "share": 0.7,
           "hotels": 1
         },
         {
           "rank": 19,
-          "city": "Dong Hoi",
-          "prevRank": 13,
-          "change": -6,
+          "city": "Hai Duong",
+          "prevRank": 27,
+          "change": 8,
           "isNew": false,
-          "share": 0.5,
-          "hotels": 0
+          "share": 0.7,
+          "hotels": 1
         },
         {
           "rank": 20,
-          "city": "Hoa Lu",
-          "prevRank": 22,
-          "change": 2,
+          "city": "Can Tho",
+          "prevRank": 15,
+          "change": -5,
           "isNew": false,
-          "share": 0.5,
+          "share": 0.6,
           "hotels": 0
         }
       ],
       "seasonality": {
         "checkinMonths": [
           {
-            "month": "2026-11",
-            "pct": 7.8
-          },
-          {
             "month": "2026-12",
-            "pct": 51.5
+            "pct": 55.2
           },
           {
             "month": "2027-01",
-            "pct": 18.2
+            "pct": 24.6
           },
           {
             "month": "2027-02",
-            "pct": 9.8
+            "pct": 9.4
           },
           {
             "month": "2027-03",
-            "pct": 7
+            "pct": 5.7
           },
           {
             "month": "2027-04",
-            "pct": 2.9
+            "pct": 2.4
           },
           {
             "month": "2027-05",
-            "pct": 1.3
+            "pct": 0.9
           },
           {
             "month": "2027-06",
-            "pct": 0.4
-          },
-          {
-            "month": "2027-07",
-            "pct": 0.4
-          },
-          {
-            "month": "2027-08",
             "pct": 0.3
           },
           {
-            "month": "2027-09",
-            "pct": 0.1
+            "month": "2027-07",
+            "pct": 0.5
+          },
+          {
+            "month": "2027-08",
+            "pct": 0.4
           },
           {
             "month": "2027-10",
-            "pct": 0.1
+            "pct": 0.2
           },
           {
             "month": "2027-11",
@@ -62727,75 +62718,75 @@
         "losDist": [
           {
             "nights": "1",
-            "pct": 35.6
+            "pct": 38.9
           },
           {
             "nights": "2",
-            "pct": 28
+            "pct": 28.5
           },
           {
             "nights": "3",
-            "pct": 16.1
+            "pct": 15.6
           },
           {
             "nights": "4+",
-            "pct": 20.4
+            "pct": 17
           }
         ],
         "leadDist": [
           {
             "band": "<7",
-            "pct": 31.8
+            "pct": 30.5
           },
           {
             "band": "7-14",
-            "pct": 9.1
+            "pct": 10.1
           },
           {
             "band": "15-30",
-            "pct": 18.7
+            "pct": 23.4
           },
           {
             "band": "31-60",
-            "pct": 17.2
+            "pct": 18
           },
           {
             "band": "60+",
-            "pct": 23.1
+            "pct": 18
           }
         ],
         "dowDist": [
           {
             "dow": 0,
-            "pct": 13.6
+            "pct": 14
           },
           {
             "dow": 1,
-            "pct": 12.8
+            "pct": 13.3
           },
           {
             "dow": 2,
-            "pct": 13.2
+            "pct": 11.4
           },
           {
             "dow": 3,
-            "pct": 13.6
+            "pct": 10.9
           },
           {
             "dow": 4,
-            "pct": 13.8
+            "pct": 13.6
           },
           {
             "dow": 5,
-            "pct": 16.9
+            "pct": 19.5
           },
           {
             "dow": 6,
-            "pct": 16
+            "pct": 17.3
           }
         ],
-        "avgLeadDays": 38,
-        "avgLOS": 2.6
+        "avgLeadDays": 33,
+        "avgLOS": 2.4
       },
       "promotions": [],
       "promoCities": [],
