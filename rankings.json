@@ -64112,6 +64112,64 @@
           "en": "NEW",
           "zh": "新上线"
         },
+        "image": "banners/th-irene.jpg",
+        "lines": {
+          "ko": [
+            "꼬립의 청정 해변 럭셔리 풀빌라 리조트.",
+            "고요한 섬에서 즐기는 프라이빗 휴식.",
+            "신규 등록 — 많은 홍보·판매 부탁드립니다!"
+          ],
+          "en": [
+            "Luxury beach pool-villa resort on pristine Koh Lipe.",
+            "A serene island sanctuary of calm and comfort.",
+            "Newly listed — please promote and sell!"
+          ],
+          "zh": [
+            "丽贝岛原生态海滩豪华泳池别墅度假村。",
+            "宁静海岛中的私享休憩之所。",
+            "全新上线，敬请大力推广销售！"
+          ]
+        },
+        "code": "1001976",
+        "hotel": "Irene Resort Koh Lipe",
+        "city": "Koh Lipe",
+        "isNew": false
+      },
+      {
+        "tag": {
+          "ko": "신규 등록",
+          "en": "NEW",
+          "zh": "新上线"
+        },
+        "image": "banners/th-grandhoward.jpg",
+        "lines": {
+          "ko": [
+            "우아함과 세심한 서비스의 방콕 호텔.",
+            "정제된 공간과 개인 맞춤 응대.",
+            "신규 등록 — 방콕 수요에 적극 판매 부탁!"
+          ],
+          "en": [
+            "A Bangkok hotel defined by elegance and service.",
+            "Refined spaces with personalized attention.",
+            "Newly listed — sell actively for Bangkok demand!"
+          ],
+          "zh": [
+            "以优雅与贴心服务著称的曼谷酒店。",
+            "精致空间，专属个性化关怀。",
+            "全新上线，敬请积极销售曼谷需求！"
+          ]
+        },
+        "code": "652060",
+        "hotel": "Grand Howard Hotel Bangkok",
+        "city": "Bangkok",
+        "isNew": false
+      },
+      {
+        "tag": {
+          "ko": "신규 등록",
+          "en": "NEW",
+          "zh": "新上线"
+        },
         "image": "banners/th-gems.jpg",
         "lines": {
           "ko": [
@@ -64141,26 +64199,26 @@
           "en": "NEW",
           "zh": "新上线"
         },
-        "image": "banners/th-grandhoward.jpg",
+        "image": "",
         "lines": {
           "ko": [
-            "우아함과 세심한 서비스의 방콕 호텔.",
-            "정제된 공간과 개인 맞춤 응대.",
+            "수쿰빗 중심의 모던 미니멀 디자인 호텔.",
+            "어스톤 감성의 객실 — 여행객과 비즈니스 모두에게.",
             "신규 등록 — 방콕 수요에 적극 판매 부탁!"
           ],
           "en": [
-            "A Bangkok hotel defined by elegance and service.",
-            "Refined spaces with personalized attention.",
+            "Modern, minimalist style in the heart of Sukhumvit.",
+            "Elegant earth-tone rooms for travelers and professionals.",
             "Newly listed — sell actively for Bangkok demand!"
           ],
           "zh": [
-            "以优雅与贴心服务著称的曼谷酒店。",
-            "精致空间，专属个性化关怀。",
+            "素坤逸核心地段的现代简约设计酒店。",
+            "大地色调客室，适合旅行与商务。",
             "全新上线，敬请积极销售曼谷需求！"
           ]
         },
-        "code": "652060",
-        "hotel": "Grand Howard Hotel Bangkok",
+        "code": "436152",
+        "hotel": "S31 Sukhumvit Hotel",
         "city": "Bangkok",
         "isNew": false
       }
