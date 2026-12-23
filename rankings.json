@@ -63872,31 +63872,89 @@
     "Japan": [
       {
         "tag": {
-          "ko": "신규 등록",
-          "en": "NEW",
-          "zh": "新上线"
+          "ko": "베스트셀러",
+          "en": "BESTSELLER",
+          "zh": "热销"
         },
-        "image": "banners/tsushima.jpg",
+        "image": "banners/jp-namba.jpg",
         "lines": {
           "ko": [
-            "기다리시던 츠시마, 드디어 오픈했습니다.",
-            "메인 지역은 아니지만 첫 스타트 — 재고 준비 완료.",
-            "많은 홍보와 판매 부탁드립니다!"
+            "OMH 베스트셀러 — 오사카 난바 중심의 소테츠 대표 호텔.",
+            "닛폰바시역 도보 2분, 도톤보리·난바 지척.",
+            "검증된 판매 1위 — 적극 노출·판매 부탁!"
           ],
           "en": [
-            "The long-awaited Tsushima is finally live.",
-            "A new frontier — fresh inventory, ready to sell.",
-            "Please promote and sell it actively!"
+            "OMH bestseller — Sotetsu's flagship in the heart of Osaka Namba.",
+            "2 min from Nippombashi Station, steps to Dotonbori and Namba.",
+            "Proven top seller — keep it front and center!"
           ],
           "zh": [
-            "期待已久的对马岛正式上线。",
-            "全新区域，库存充足，即刻可售。",
-            "敬请大力推广与销售！"
+            "OMH 热销冠军 — 大阪难波核心的相铁旗舰酒店。",
+            "日本桥站步行2分钟，紧邻道顿堀与难波。",
+            "销量验证之选，敬请重点推广销售！"
           ]
         },
-        "code": "462943",
-        "hotel": "Toyoko Inn Tsushima Hitakatsu",
-        "city": "Tsushima",
+        "code": "130959",
+        "hotel": "Sotetsu Grand Fresa Osaka-Namba",
+        "city": "Osaka",
+        "isNew": false
+      },
+      {
+        "tag": {
+          "ko": "베스트셀러",
+          "en": "BESTSELLER",
+          "zh": "热销"
+        },
+        "image": "banners/jp-kayabacho.jpg",
+        "lines": {
+          "ko": [
+            "OMH 베스트셀러 — 도쿄 니혼바시의 소테츠 프레사 인.",
+            "카야바초역 도보 1분, 긴자·도쿄역 접근 편리.",
+            "꾸준한 판매 상위 — 도쿄 수요에 적극 판매!"
+          ],
+          "en": [
+            "OMH bestseller — Sotetsu Fresa Inn by Tokyo's Nihombashi.",
+            "1 min from Kayabacho Station, close to Ginza and Tokyo Station.",
+            "Consistent top seller — promote actively for Tokyo demand!"
+          ],
+          "zh": [
+            "OMH 热销之选 — 东京日本桥的相铁 Fresa Inn。",
+            "茅场町站步行1分钟，银座与东京站近在咫尺。",
+            "稳居销量前列，敬请积极销售东京需求！"
+          ]
+        },
+        "code": "667093",
+        "hotel": "Sotetsu Fresa Inn Nihombashi-Kayabacho",
+        "city": "Tokyo",
+        "isNew": false
+      },
+      {
+        "tag": {
+          "ko": "베스트셀러",
+          "en": "BESTSELLER",
+          "zh": "热销"
+        },
+        "image": "banners/jp-shinsaibashi.jpg",
+        "lines": {
+          "ko": [
+            "OMH 베스트셀러 — 오사카 신사이바시의 소테츠 프레사 인.",
+            "신사이바시역 도보 5분, 쇼핑가 한복판.",
+            "검증된 판매 강세 — 오사카 수요에 계속 판매!"
+          ],
+          "en": [
+            "OMH bestseller — Sotetsu Fresa Inn in Osaka Shinsaibashi.",
+            "5 min from Shinsaibashi Station, heart of the shopping district.",
+            "Proven strong seller — keep promoting for Osaka demand!"
+          ],
+          "zh": [
+            "OMH 热销之选 — 大阪心斋桥的相铁 Fresa Inn。",
+            "心斋桥站步行5分钟，坐落购物街中心。",
+            "销量强劲之选，敬请持续推广大阪需求！"
+          ]
+        },
+        "code": "346945",
+        "hotel": "Sotetsu Fresa Inn Osaka-Shinsaibashi",
+        "city": "Osaka",
         "isNew": false
       }
     ],
