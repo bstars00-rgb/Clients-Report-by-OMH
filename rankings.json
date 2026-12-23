@@ -24,6 +24,7 @@
         "en": "Japan",
         "ko": "일본",
         "zh": "日本",
+        "vi": "Nhật Bản",
         "flag": "🇯🇵"
       },
       "total": 100,
@@ -1436,6 +1437,7 @@
         "en": "Korea",
         "ko": "한국",
         "zh": "韩国",
+        "vi": "Hàn Quốc",
         "flag": "🇰🇷"
       },
       "total": 50,
@@ -61905,6 +61907,7 @@
         "en": "Vietnam",
         "ko": "베트남",
         "zh": "越南",
+        "vi": "Việt Nam",
         "flag": "🇻🇳"
       },
       "total": 50,
@@ -63016,6 +63019,7 @@
         "en": "Malaysia",
         "ko": "말레이시아",
         "zh": "马来西亚",
+        "vi": "Malaysia",
         "flag": "🇲🇾"
       },
       "total": 0,
@@ -63199,6 +63203,7 @@
         "en": "Singapore",
         "ko": "싱가포르",
         "zh": "新加坡",
+        "vi": "Singapore",
         "flag": "🇸🇬"
       },
       "total": 0,
@@ -63362,6 +63367,7 @@
         "en": "Taiwan",
         "ko": "대만",
         "zh": "台湾",
+        "vi": "Đài Loan",
         "flag": "🇹🇼"
       },
       "total": 0,
@@ -63473,6 +63479,7 @@
         "en": "Hong Kong",
         "ko": "홍콩",
         "zh": "香港",
+        "vi": "Hồng Kông",
         "flag": "🇭🇰"
       },
       "total": 0,
@@ -63672,6 +63679,7 @@
         "en": "Thailand",
         "ko": "태국",
         "zh": "泰国",
+        "vi": "Thái Lan",
         "flag": "🇹🇭"
       },
       "total": 0,
@@ -63874,7 +63882,8 @@
         "tag": {
           "ko": "베스트셀러",
           "en": "BESTSELLER",
-          "zh": "热销"
+          "zh": "热销",
+          "vi": "BÁN CHẠY"
         },
         "image": "banners/jp-namba.jpg",
         "lines": {
@@ -63892,6 +63901,11 @@
             "OMH 热销冠军 — 大阪难波核心的相铁旗舰酒店。",
             "日本桥站步行2分钟，紧邻道顿堀与难波。",
             "销量验证之选，敬请重点推广销售！"
+          ],
+          "vi": [
+            "Bán chạy nhất OMH — khách sạn hàng đầu của Sotetsu ngay trung tâm Namba, Osaka.",
+            "Cách ga Nippombashi 2 phút, sát Dotonbori và Namba.",
+            "Đã kiểm chứng top doanh số — hãy ưu tiên quảng bá!"
           ]
         },
         "code": "130959",
@@ -63903,7 +63917,8 @@
         "tag": {
           "ko": "베스트셀러",
           "en": "BESTSELLER",
-          "zh": "热销"
+          "zh": "热销",
+          "vi": "BÁN CHẠY"
         },
         "image": "banners/jp-kayabacho.jpg",
         "lines": {
@@ -63921,6 +63936,11 @@
             "OMH 热销之选 — 东京日本桥的相铁 Fresa Inn。",
             "茅场町站步行1分钟，银座与东京站近在咫尺。",
             "稳居销量前列，敬请积极销售东京需求！"
+          ],
+          "vi": [
+            "Bán chạy nhất OMH — Sotetsu Fresa Inn cạnh Nihombashi, Tokyo.",
+            "Cách ga Kayabacho 1 phút, gần Ginza và ga Tokyo.",
+            "Luôn dẫn đầu doanh số — đẩy mạnh cho nhu cầu Tokyo!"
           ]
         },
         "code": "667093",
@@ -63932,7 +63952,8 @@
         "tag": {
           "ko": "베스트셀러",
           "en": "BESTSELLER",
-          "zh": "热销"
+          "zh": "热销",
+          "vi": "BÁN CHẠY"
         },
         "image": "banners/jp-shinsaibashi.jpg",
         "lines": {
@@ -63950,6 +63971,11 @@
             "OMH 热销之选 — 大阪心斋桥的相铁 Fresa Inn。",
             "心斋桥站步行5分钟，坐落购物街中心。",
             "销量强劲之选，敬请持续推广大阪需求！"
+          ],
+          "vi": [
+            "Bán chạy nhất OMH — Sotetsu Fresa Inn tại Shinsaibashi, Osaka.",
+            "Cách ga Shinsaibashi 5 phút, ngay trung tâm mua sắm.",
+            "Doanh số mạnh đã kiểm chứng — tiếp tục quảng bá cho Osaka!"
           ]
         },
         "code": "346945",
@@ -63963,7 +63989,8 @@
         "tag": {
           "ko": "신규 · 홍대 신상 호텔",
           "en": "NEW · Hongdae Opening",
-          "zh": "新开业 · 弘大新酒店"
+          "zh": "新开业 · 弘大新酒店",
+          "vi": "MỚI · Khai trương Hongdae"
         },
         "image": "banners/myme.jpg",
         "lines": {
@@ -63981,6 +64008,11 @@
             "弘大·合井·麻浦，2026年7月新开业的精品酒店。",
             "双床房库存充足——最适合入境游与团队。",
             "9月起新增库存——即刻开售推广！"
+          ],
+          "vi": [
+            "Khách sạn boutique mới toanh tại Hongdae-Hapjeong (Mapo), khai trương 7/2026.",
+            "Phòng twin dồi dào — lý tưởng cho khách inbound và đoàn.",
+            "Đã có hàng từ tháng 9 — bắt đầu bán và quảng bá ngay!"
           ]
         },
         "code": "1001793",
@@ -63993,7 +64025,8 @@
         "tag": {
           "ko": "신규 · 명동 신상 호텔",
           "en": "NEW · Myeongdong Opening",
-          "zh": "新开业 · 明洞新酒店"
+          "zh": "新开业 · 明洞新酒店",
+          "vi": "MỚI · Khai trương Myeongdong"
         },
         "image": "banners/sl-myeongdong.jpg",
         "lines": {
@@ -64011,6 +64044,11 @@
             "明洞·忠武路，2025年11月开业的生活方式都市酒店。",
             "已确保双床·大床房库存——最适合入境游。",
             "即刻开售推广！"
+          ],
+          "vi": [
+            "Khách sạn đô thị phong cách tại Myeongdong·Chungmuro, khai trương 11/2025.",
+            "Đã có phòng twin & double — lý tưởng cho khách inbound.",
+            "Bắt đầu bán và quảng bá ngay!"
           ]
         },
         "code": "1001929",
@@ -64023,7 +64061,8 @@
         "tag": {
           "ko": "프로모션",
           "en": "PROMO",
-          "zh": "促销"
+          "zh": "促销",
+          "vi": "KHUYẾN MÃI"
         },
         "image": "banners/kr-aewol.jpg",
         "lines": {
@@ -64041,6 +64080,11 @@
             "济州涯月，尽享自然与悠闲的住宿。",
             "临近涯月海岸路、咖啡街与涵潭海滩。",
             "促销进行中，敬请大力推广销售！"
+          ],
+          "vi": [
+            "Kỳ nghỉ thư thái giữa thiên nhiên Aewol, Jeju.",
+            "Gần đường ven biển, phố cà phê & bãi Handam.",
+            "Đang khuyến mãi — hãy quảng bá và bán!"
           ]
         },
         "code": "672798",
@@ -64055,7 +64099,8 @@
         "tag": {
           "ko": "프로모션",
           "en": "PROMO",
-          "zh": "促销"
+          "zh": "促销",
+          "vi": "KHUYẾN MÃI"
         },
         "image": "banners/vn-mvillage.jpg",
         "lines": {
@@ -64073,6 +64118,11 @@
             "会安首家河畔海滨现代村生活方式度假村。",
             "热带绿意、户外泳池与多功能空间。",
             "促销进行中，敬请积极销售！"
+          ],
+          "vi": [
+            "Khu nghỉ Modern Village ven sông & biển đầu tiên của Hội An.",
+            "Cây xanh nhiệt đới, hồ bơi ngoài trời, không gian linh hoạt.",
+            "Đang khuyến mãi — hãy bán tích cực!"
           ]
         },
         "code": "1002008",
@@ -64085,7 +64135,8 @@
         "tag": {
           "ko": "프로모션",
           "en": "PROMO",
-          "zh": "促销"
+          "zh": "促销",
+          "vi": "KHUYẾN MÃI"
         },
         "image": "banners/vn-greenworld.jpg",
         "lines": {
@@ -64103,6 +64154,11 @@
             "芽庄市中心的精致四星酒店。",
             "步行2~3分钟到海滩，设施现代。",
             "促销进行中，短住长住皆宜！"
+          ],
+          "vi": [
+            "Khách sạn 4 sao tinh tế ngay trung tâm Nha Trang.",
+            "Đi bộ 2–3 phút ra biển, tiện nghi hiện đại.",
+            "Đang khuyến mãi — hợp cho lưu trú ngắn & dài ngày!"
           ]
         },
         "code": "738625",
@@ -64114,7 +64170,8 @@
         "tag": {
           "ko": "프로모션",
           "en": "PROMO",
-          "zh": "促销"
+          "zh": "促销",
+          "vi": "KHUYẾN MÃI"
         },
         "image": "banners/vn-intercont.jpg",
         "lines": {
@@ -64132,6 +64189,11 @@
             "芽庄海滨奢华洲际酒店。",
             "277间客房套房，海湾美食与水疗。",
             "促销进行中，主攻高端需求！"
+          ],
+          "vi": [
+            "InterContinental sang trọng bên bờ biển Nha Trang.",
+            "277 phòng/suite, ẩm thực cao cấp & spa bên vịnh.",
+            "Đang khuyến mãi — đón nhu cầu cao cấp!"
           ]
         },
         "code": "654455",
@@ -64145,7 +64207,8 @@
         "tag": {
           "ko": "신규 등록",
           "en": "NEW",
-          "zh": "新上线"
+          "zh": "新上线",
+          "vi": "MỚI"
         },
         "image": "banners/th-irene.jpg",
         "lines": {
@@ -64163,6 +64226,11 @@
             "丽贝岛原生态海滩豪华泳池别墅度假村。",
             "宁静海岛中的私享休憩之所。",
             "全新上线，敬请大力推广销售！"
+          ],
+          "vi": [
+            "Khu nghỉ pool-villa biển sang trọng trên đảo Koh Lipe hoang sơ.",
+            "Thiên đường đảo yên bình, thư thái và tiện nghi.",
+            "Mới lên sàn — hãy quảng bá và bán!"
           ]
         },
         "code": "1001976",
@@ -64174,7 +64242,8 @@
         "tag": {
           "ko": "신규 등록",
           "en": "NEW",
-          "zh": "新上线"
+          "zh": "新上线",
+          "vi": "MỚI"
         },
         "image": "banners/th-grandhoward.jpg",
         "lines": {
@@ -64192,6 +64261,11 @@
             "以优雅与贴心服务著称的曼谷酒店。",
             "精致空间，专属个性化关怀。",
             "全新上线，敬请积极销售曼谷需求！"
+          ],
+          "vi": [
+            "Khách sạn Bangkok nổi bật bởi sự thanh lịch và dịch vụ.",
+            "Không gian tinh tế với sự chăm sóc tận tâm.",
+            "Mới lên sàn — bán tích cực cho nhu cầu Bangkok!"
           ]
         },
         "code": "652060",
@@ -64203,7 +64277,8 @@
         "tag": {
           "ko": "신규 등록",
           "en": "NEW",
-          "zh": "新上线"
+          "zh": "新上线",
+          "vi": "MỚI"
         },
         "image": "banners/th-gems.jpg",
         "lines": {
@@ -64221,6 +64296,11 @@
             "芭堤雅宝石主题家庭泳池别墅度假村。",
             "融合非洲矿业传承与地中海风情。",
             "全新上线，敬请大力推广销售！"
+          ],
+          "vi": [
+            "Khu nghỉ pool-villa gia đình chủ đề đá quý tại Pattaya.",
+            "Giao thoa di sản khai mỏ châu Phi và nét ấm Địa Trung Hải.",
+            "Mới lên sàn — hãy quảng bá và bán!"
           ]
         },
         "code": "665814",
@@ -64232,7 +64312,8 @@
         "tag": {
           "ko": "신규 등록",
           "en": "NEW",
-          "zh": "新上线"
+          "zh": "新上线",
+          "vi": "MỚI"
         },
         "image": "banners/th-s31.jpg",
         "lines": {
@@ -64250,6 +64331,11 @@
             "素坤逸核心地段的现代简约设计酒店。",
             "大地色调客室，适合旅行与商务。",
             "全新上线，敬请积极销售曼谷需求！"
+          ],
+          "vi": [
+            "Phong cách hiện đại, tối giản ngay trung tâm Sukhumvit.",
+            "Phòng tông đất thanh lịch cho du khách và doanh nhân.",
+            "Mới lên sàn — bán tích cực cho nhu cầu Bangkok!"
           ]
         },
         "code": "436152",
@@ -64261,7 +64347,8 @@
         "tag": {
           "ko": "신규 등록",
           "en": "NEW",
-          "zh": "新上线"
+          "zh": "新上线",
+          "vi": "MỚI"
         },
         "image": "banners/th-andakira.jpg",
         "lines": {
@@ -64279,6 +64366,11 @@
             "普吉巴东海滩中心的现代时尚设计酒店。",
             "坐拥巴东市景与安达曼海景的雅致都市住宿。",
             "全新上线，敬请大力推广销售！"
+          ],
+          "vi": [
+            "Khách sạn thiết kế hiện đại, sang chảnh ngay bãi Patong, Phuket.",
+            "Tiện nghi đô thị phong cách, nhìn ra skyline Patong và biển Andaman.",
+            "Mới lên sàn — hãy quảng bá và bán!"
           ]
         },
         "code": "362133",
@@ -64290,7 +64382,8 @@
         "tag": {
           "ko": "신규 등록",
           "en": "NEW",
-          "zh": "新上线"
+          "zh": "新上线",
+          "vi": "MỚI"
         },
         "image": "banners/th-aim.jpg",
         "lines": {
@@ -64308,6 +64401,11 @@
             "普吉巴东核心地段的现代简约酒店。",
             "步行可达尚泰购物中心、班赞市场与邦拉路。",
             "全新上线，敬请大力推广销售！"
+          ],
+          "vi": [
+            "Khách sạn tối giản hiện đại ngay trung tâm Patong, Phuket.",
+            "Sát Jungceylon Mall, chợ Banzaan và phố Bangla.",
+            "Mới lên sàn — hãy quảng bá và bán!"
           ]
         },
         "code": "739680",
@@ -64319,7 +64417,8 @@
         "tag": {
           "ko": "신규 등록",
           "en": "NEW",
-          "zh": "新上线"
+          "zh": "新上线",
+          "vi": "MỚI"
         },
         "image": "banners/th-garner.jpg",
         "lines": {
@@ -64337,6 +64436,11 @@
             "芭堤雅市中心舒适而富有个性的酒店。",
             "步行可达芭堤雅海滩与中央节日购物中心。",
             "全新上线，敬请积极销售芭堤雅需求！"
+          ],
+          "vi": [
+            "Khách sạn tiện nghi, đậm cá tính ở trung tâm Pattaya.",
+            "Đi bộ ngắn tới biển Pattaya và Central Festival.",
+            "Mới lên sàn — bán tích cực cho nhu cầu Pattaya!"
           ]
         },
         "code": "1041258",
@@ -64348,7 +64452,8 @@
         "tag": {
           "ko": "신규 등록",
           "en": "NEW",
-          "zh": "新上线"
+          "zh": "新上线",
+          "vi": "MỚI"
         },
         "image": "banners/th-holidayinn.jpg",
         "lines": {
@@ -64366,6 +64471,11 @@
             "曼谷中央码头旁的 IHG 快捷假日酒店。",
             "位于沙潘他信 BTS 与沙吞码头之间，出行便捷。",
             "全新上线，敬请积极销售曼谷需求！"
+          ],
+          "vi": [
+            "Holiday Inn Express của IHG cạnh Central Pier, Bangkok.",
+            "Giữa BTS Saphan Taksin và bến Sathorn — đi lại khắp nơi dễ dàng.",
+            "Mới lên sàn — bán tích cực cho nhu cầu Bangkok!"
           ]
         },
         "code": "956673",
@@ -64377,7 +64487,8 @@
         "tag": {
           "ko": "신규 등록",
           "en": "NEW",
-          "zh": "新上线"
+          "zh": "新上线",
+          "vi": "MỚI"
         },
         "image": "banners/th-villadeva.jpg",
         "lines": {
@@ -64395,6 +64506,11 @@
             "曼谷使馆与商务区的泰式风情度假酒店。",
             "传统韵味与现代舒适交融的都市静谧之所。",
             "全新上线，敬请积极销售曼谷需求！"
+          ],
+          "vi": [
+            "Khu nghỉ phong cách Thái tại khu đại sứ quán & thương mại Bangkok.",
+            "Chốn nghỉ yên bình, nơi nét di sản gặp gỡ cuộc sống hiện đại.",
+            "Mới lên sàn — bán tích cực cho nhu cầu Bangkok!"
           ]
         },
         "code": "842879",
@@ -64408,7 +64524,8 @@
         "tag": {
           "ko": "프로모션",
           "en": "PROMO",
-          "zh": "促销"
+          "zh": "促销",
+          "vi": "KHUYẾN MÃI"
         },
         "image": "banners/hk-harbourview.jpg",
         "lines": {
@@ -64426,6 +64543,11 @@
             "位于香港市中心，坐拥维多利亚港景。",
             "临近湾仔与中环商务及旅游区。",
             "促销进行中，敬请大力推广销售！"
+          ],
+          "vi": [
+            "Trung tâm Hong Kong với tầm nhìn vịnh Victoria.",
+            "Gần khu thương mại & du lịch Wan Chai và Central.",
+            "Đang khuyến mãi — hãy quảng bá và bán!"
           ]
         },
         "code": "599412",
