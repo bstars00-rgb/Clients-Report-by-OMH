@@ -13,10 +13,10 @@
     "Korea",
     "Vietnam",
     "Thailand",
+    "Hong Kong",
     "Malaysia",
     "Singapore",
-    "Taiwan",
-    "Hong Kong"
+    "Taiwan"
   ],
   "countries": {
     "Japan": {
@@ -63602,6 +63602,265 @@
       "hbSummary": null,
       "monthly": null
     },
+    "Hong Kong": {
+      "meta": {
+        "en": "Hong Kong",
+        "ko": "홍콩",
+        "zh": "香港",
+        "vi": "Hồng Kông",
+        "flag": "🇭🇰"
+      },
+      "total": 5,
+      "cities": [
+        "Hong Kong",
+        "Hong Kong Island",
+        "Kowloon"
+      ],
+      "hotels": [
+        {
+          "rank": 1,
+          "hotel": "The Charterhouse Causeway Bay Hong Kong",
+          "code": "649842",
+          "city": "Hong Kong Island",
+          "prevRank": 1,
+          "change": 0,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 2,
+          "hotel": "Stanford Hillview Hotel",
+          "code": "803644",
+          "city": "Kowloon",
+          "prevRank": 5,
+          "change": 3,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 3,
+          "hotel": "The Kowloon Hotel",
+          "code": "104233",
+          "city": "Kowloon",
+          "prevRank": 10,
+          "change": 7,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 4,
+          "hotel": "Hong Kong Harbour Hotel",
+          "code": "1001811",
+          "city": "Hong Kong",
+          "prevRank": 4,
+          "change": 0,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 5,
+          "hotel": "Hotel Alexandra",
+          "code": "534247",
+          "city": "Hong Kong Island",
+          "prevRank": 2,
+          "change": -3,
+          "isNew": false,
+          "promoPct": null
+        }
+      ],
+      "insights": {
+        "topHotel": {
+          "hotel": "The Charterhouse Causeway Bay Hong Kong",
+          "city": "Hong Kong Island"
+        },
+        "topClimber": {
+          "hotel": "The Kowloon Hotel",
+          "city": "Kowloon",
+          "change": 7
+        },
+        "topFaller": {
+          "hotel": "Hotel Alexandra",
+          "city": "Hong Kong Island",
+          "change": -3
+        },
+        "newCount": 0,
+        "newExample": null,
+        "hotCity": {
+          "city": "Hong Kong Island",
+          "count": 2
+        },
+        "risingCity": {
+          "city": "Kowloon",
+          "count": 2,
+          "up": 10
+        },
+        "climbCount": 2,
+        "fallCount": 1,
+        "actions": [
+          {
+            "key": "recRisingCity",
+            "p": {
+              "city": "Kowloon",
+              "n": 2
+            }
+          },
+          {
+            "key": "recClimber",
+            "p": {
+              "hotel": "The Kowloon Hotel",
+              "city": "Kowloon",
+              "n": 7
+            }
+          },
+          {
+            "key": "recHotCity",
+            "p": {
+              "city": "Hong Kong Island",
+              "n": 2
+            }
+          },
+          {
+            "key": "recTop",
+            "p": {
+              "hotel": "The Charterhouse Causeway Bay Hong Kong",
+              "city": "Hong Kong Island"
+            }
+          }
+        ]
+      },
+      "cityRanking": [
+        {
+          "rank": 1,
+          "city": "Hong Kong Island",
+          "prevRank": 1,
+          "change": 0,
+          "isNew": false,
+          "share": 56.8,
+          "hotels": 2
+        },
+        {
+          "rank": 2,
+          "city": "Kowloon",
+          "prevRank": 2,
+          "change": 0,
+          "isNew": false,
+          "share": 36.5,
+          "hotels": 2
+        },
+        {
+          "rank": 3,
+          "city": "Hong Kong",
+          "prevRank": 3,
+          "change": 0,
+          "isNew": false,
+          "share": 6.8,
+          "hotels": 1
+        }
+      ],
+      "seasonality": {
+        "checkinMonths": [
+          {
+            "month": "2026-12",
+            "pct": 7.4
+          },
+          {
+            "month": "2027-01",
+            "pct": 55.6
+          },
+          {
+            "month": "2027-02",
+            "pct": 25.9
+          },
+          {
+            "month": "2027-03",
+            "pct": 11.1
+          }
+        ],
+        "losDist": [
+          {
+            "nights": "1",
+            "pct": 44.4
+          },
+          {
+            "nights": "2",
+            "pct": 3.7
+          },
+          {
+            "nights": "3",
+            "pct": 29.6
+          },
+          {
+            "nights": "4+",
+            "pct": 22.2
+          }
+        ],
+        "leadDist": [
+          {
+            "band": "<7",
+            "pct": 0
+          },
+          {
+            "band": "7-14",
+            "pct": 7.4
+          },
+          {
+            "band": "15-30",
+            "pct": 14.8
+          },
+          {
+            "band": "31-60",
+            "pct": 63
+          },
+          {
+            "band": "60+",
+            "pct": 14.8
+          }
+        ],
+        "dowDist": [
+          {
+            "dow": 0,
+            "pct": 22.2
+          },
+          {
+            "dow": 1,
+            "pct": 14.8
+          },
+          {
+            "dow": 2,
+            "pct": 14.8
+          },
+          {
+            "dow": 3,
+            "pct": 18.5
+          },
+          {
+            "dow": 4,
+            "pct": 14.8
+          },
+          {
+            "dow": 5,
+            "pct": 7.4
+          },
+          {
+            "dow": 6,
+            "pct": 7.4
+          }
+        ],
+        "avgLeadDays": 43,
+        "avgLOS": 2.7
+      },
+      "promotions": [],
+      "promoCities": [],
+      "promoSummary": {
+        "hotels": 0,
+        "maxPct": 0,
+        "avgPct": 0
+      },
+      "hardblock": [],
+      "hbCities": [],
+      "hbSummary": null,
+      "monthly": null
+    },
     "Malaysia": {
       "meta": {
         "en": "Malaysia",
@@ -64057,206 +64316,6 @@
             "ko": "",
             "zh": null,
             "region": "Taichung",
-            "star": "5.0"
-          }
-        ]
-      }
-    },
-    "Hong Kong": {
-      "meta": {
-        "en": "Hong Kong",
-        "ko": "홍콩",
-        "zh": "香港",
-        "vi": "Hồng Kông",
-        "flag": "🇭🇰"
-      },
-      "total": 0,
-      "cities": [],
-      "hotels": [],
-      "insights": null,
-      "cityRanking": [],
-      "seasonality": null,
-      "newMarket": true,
-      "showcase": {
-        "total": 500,
-        "capped": true,
-        "regionCount": 23,
-        "topRegions": [
-          {
-            "name": "Kowloon",
-            "n": 344
-          },
-          {
-            "name": "Hong Kong",
-            "n": 101
-          },
-          {
-            "name": "Hong Kong Island",
-            "n": 8
-          },
-          {
-            "name": "Tsuen Wan",
-            "n": 6
-          },
-          {
-            "name": "Sha Tin",
-            "n": 4
-          },
-          {
-            "name": "Kwai Chung",
-            "n": 4
-          },
-          {
-            "name": "Tsing Yi",
-            "n": 3
-          },
-          {
-            "name": "Lantau",
-            "n": 3
-          },
-          {
-            "name": "Tai Po",
-            "n": 3
-          },
-          {
-            "name": "Tuen Mun",
-            "n": 3
-          }
-        ],
-        "stars": [
-          {
-            "star": "5.0",
-            "n": 32
-          },
-          {
-            "star": "4.5",
-            "n": 11
-          },
-          {
-            "star": "4.0",
-            "n": 58
-          },
-          {
-            "star": "3.5",
-            "n": 45
-          },
-          {
-            "star": "3.0",
-            "n": 55
-          },
-          {
-            "star": "2.5",
-            "n": 184
-          },
-          {
-            "star": "2.0",
-            "n": 80
-          },
-          {
-            "star": "1.5",
-            "n": 5
-          },
-          {
-            "star": "1.0",
-            "n": 28
-          }
-        ],
-        "fiveStarCount": 32,
-        "featured": [
-          {
-            "code": 273073,
-            "en": "Hong Kong SkyCity Marriott Hotel",
-            "ko": "홍콩 스카이시티 메리어트 호텔",
-            "zh": "香港天际万豪酒店",
-            "region": "Chek Lap Kok",
-            "star": "5.0"
-          },
-          {
-            "code": 552116,
-            "en": "Regal Airport Hotel",
-            "ko": "리갈 에어포트 호텔",
-            "zh": "富豪机场酒店",
-            "region": "Chek Lap Kok",
-            "star": "5.0"
-          },
-          {
-            "code": 178220,
-            "en": "Conrad Hong Kong",
-            "ko": "콘라드 홍콩",
-            "zh": "香港港丽酒店",
-            "region": "Hong Kong",
-            "star": "5.0"
-          },
-          {
-            "code": 145733,
-            "en": "Four Seasons Hotel Hong Kong",
-            "ko": "포 시즌스 호텔 홍콩",
-            "zh": "香港四季酒店",
-            "region": "Hong Kong",
-            "star": "5.0"
-          },
-          {
-            "code": 314932,
-            "en": "Grand Hyatt Hong Kong",
-            "ko": "그랜드 하얏트 홍콩",
-            "zh": "香港君悦酒店",
-            "region": "Hong Kong",
-            "star": "5.0"
-          },
-          {
-            "code": 241784,
-            "en": "Hyatt Centric Victoria Harbour Hong Kong",
-            "ko": "하얏트 센트릭 빅토리아 하버 홍콩",
-            "zh": "香港维港凯悦尚萃酒店",
-            "region": "Hong Kong",
-            "star": "5.0"
-          },
-          {
-            "code": 146275,
-            "en": "Island Shangri-La, Hong Kong",
-            "ko": "아일랜드 샹그릴라 홍콩",
-            "zh": "港岛香格里拉",
-            "region": "Hong Kong",
-            "star": "5.0"
-          },
-          {
-            "code": 144962,
-            "en": "Lanson Place Causeway Bay, Hong Kong",
-            "ko": "랜슨 플레이스 코즈웨이베이, 홍콩",
-            "zh": "香港逸兰铜锣湾酒店",
-            "region": "Hong Kong",
-            "star": "5.0"
-          },
-          {
-            "code": 108861,
-            "en": "Regal Hongkong Hotel",
-            "ko": "리걸 홍콩 호텔",
-            "zh": "富豪香港酒店",
-            "region": "Hong Kong",
-            "star": "5.0"
-          },
-          {
-            "code": 129620,
-            "en": "The Landmark Mandarin Oriental, Hong Kong",
-            "ko": "더 랜드마크 만다린 오리엔탈, 홍콩",
-            "zh": "香港置地文华东方酒店",
-            "region": "Hong Kong",
-            "star": "5.0"
-          },
-          {
-            "code": 227022,
-            "en": "The Murray, Hong Kong, a Niccolo Hotel",
-            "ko": "더 머레이, 홍콩, 어 니콜로 호텔",
-            "zh": "香港美利酒店",
-            "region": "Hong Kong",
-            "star": "5.0"
-          },
-          {
-            "code": 317908,
-            "en": "The Park Lane Hong Kong, a Pullman Hotel",
-            "ko": "파크 레인 홍콩, 풀만 호텔",
-            "zh": "柏宁酒店",
-            "region": "Hong Kong",
             "star": "5.0"
           }
         ]
