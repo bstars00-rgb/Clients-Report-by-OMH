@@ -12,11 +12,11 @@
     "Japan",
     "Korea",
     "Vietnam",
+    "Thailand",
     "Malaysia",
     "Singapore",
     "Taiwan",
-    "Hong Kong",
-    "Thailand"
+    "Hong Kong"
   ],
   "countries": {
     "Japan": {
@@ -63014,6 +63014,594 @@
       },
       "monthly": null
     },
+    "Thailand": {
+      "meta": {
+        "en": "Thailand",
+        "ko": "태국",
+        "zh": "泰国",
+        "vi": "Thái Lan",
+        "flag": "🇹🇭"
+      },
+      "total": 27,
+      "cities": [
+        "Bang Phli",
+        "Bang Sao Thong",
+        "Bangkok",
+        "Chiang Mai",
+        "Ko Lanta",
+        "Krabi",
+        "Mai Khao",
+        "Maprao Island",
+        "Nakhon Phanom",
+        "Patong",
+        "Pattaya",
+        "Wichit"
+      ],
+      "hotels": [
+        {
+          "rank": 1,
+          "hotel": "S Box Sukhumvit Hotel",
+          "code": "858399",
+          "city": "Bangkok",
+          "prevRank": 2,
+          "change": 1,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 2,
+          "hotel": "Andakira Hotel",
+          "code": "362133",
+          "city": "Patong",
+          "prevRank": 1,
+          "change": -1,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 3,
+          "hotel": "Estella Phuket MaiKhao Beach Resort",
+          "code": "502301",
+          "city": "Mai Khao",
+          "prevRank": 14,
+          "change": 11,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 4,
+          "hotel": "Ramada by Wyndham Bangkok Ten Ekamai Residences",
+          "code": "744387",
+          "city": "Bangkok",
+          "prevRank": 26,
+          "change": 22,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 5,
+          "hotel": "Phuket Leelavadee Hua Ting Resort",
+          "code": "166889",
+          "city": "Patong",
+          "prevRank": null,
+          "change": null,
+          "isNew": true,
+          "promoPct": null
+        },
+        {
+          "rank": 6,
+          "hotel": "Oakwood Studios Sukhumvit Bangkok",
+          "code": "775365",
+          "city": "Bangkok",
+          "prevRank": 6,
+          "change": 0,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 7,
+          "hotel": "S31 Sukhumvit Hotel",
+          "code": "436152",
+          "city": "Bangkok",
+          "prevRank": null,
+          "change": null,
+          "isNew": true,
+          "promoPct": null
+        },
+        {
+          "rank": 8,
+          "hotel": "Wyndham Bangkok Queen Convention Centre",
+          "code": "739778",
+          "city": "Bangkok",
+          "prevRank": null,
+          "change": null,
+          "isNew": true,
+          "promoPct": null
+        },
+        {
+          "rank": 9,
+          "hotel": "So Boutique Suvarnabhumi",
+          "code": "803379",
+          "city": "Bang Sao Thong",
+          "prevRank": 7,
+          "change": -2,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 10,
+          "hotel": "HOMM Sukhumvit34 Bangkok by Banyan Tree Group",
+          "code": "777329",
+          "city": "Bangkok",
+          "prevRank": 12,
+          "change": 2,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 11,
+          "hotel": "Beehive Boutique Hotel Phuket",
+          "code": "419890",
+          "city": "Wichit",
+          "prevRank": null,
+          "change": null,
+          "isNew": true,
+          "promoPct": null
+        },
+        {
+          "rank": 12,
+          "hotel": "VELA Dhi Nakhon Phanom",
+          "code": "831740",
+          "city": "Nakhon Phanom",
+          "prevRank": 28,
+          "change": 16,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 13,
+          "hotel": "Manhattan Bangkok",
+          "code": "165005",
+          "city": "Bangkok",
+          "prevRank": null,
+          "change": null,
+          "isNew": true,
+          "promoPct": null
+        },
+        {
+          "rank": 14,
+          "hotel": "Amora NeoLuxe Suites Hotel",
+          "code": "571157",
+          "city": "Bangkok",
+          "prevRank": 22,
+          "change": 8,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 15,
+          "hotel": "Shanghai Mansion Bangkok",
+          "code": "154352",
+          "city": "Bangkok",
+          "prevRank": null,
+          "change": null,
+          "isNew": true,
+          "promoPct": null
+        },
+        {
+          "rank": 16,
+          "hotel": "Deevana Plaza Krabi Aonang",
+          "code": "579137",
+          "city": "Krabi",
+          "prevRank": null,
+          "change": null,
+          "isNew": true,
+          "promoPct": null
+        },
+        {
+          "rank": 17,
+          "hotel": "Island Escape by Burasari , Coconut Island",
+          "code": "491864",
+          "city": "Maprao Island",
+          "prevRank": null,
+          "change": null,
+          "isNew": true,
+          "promoPct": null
+        },
+        {
+          "rank": 18,
+          "hotel": "Sawaddi Patong Resort & Spa by Tolani",
+          "code": "384902",
+          "city": "Patong",
+          "prevRank": 11,
+          "change": -7,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 19,
+          "hotel": "Garner Hotel Pattaya Central",
+          "code": "1041258",
+          "city": "Pattaya",
+          "prevRank": 19,
+          "change": 0,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 20,
+          "hotel": "Villa Deva Resort And Hotel Bangkok",
+          "code": "842879",
+          "city": "Bangkok",
+          "prevRank": null,
+          "change": null,
+          "isNew": true,
+          "promoPct": null
+        },
+        {
+          "rank": 21,
+          "hotel": "Twin Lotus Resort and Spa - ADULT ONLY",
+          "code": "144991",
+          "city": "Ko Lanta",
+          "prevRank": 24,
+          "change": 3,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 22,
+          "hotel": "S33 Compact Sukhumvit Hotel",
+          "code": "604506",
+          "city": "Bangkok",
+          "prevRank": 13,
+          "change": -9,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 23,
+          "hotel": "MeStyle Museum Hotel",
+          "code": "535014",
+          "city": "Bangkok",
+          "prevRank": 29,
+          "change": 6,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 24,
+          "hotel": "Eastin Thana City Golf Resort Bangkok",
+          "code": "262620",
+          "city": "Bang Phli",
+          "prevRank": null,
+          "change": null,
+          "isNew": true,
+          "promoPct": null
+        },
+        {
+          "rank": 25,
+          "hotel": "Signature Pattaya Hotel",
+          "code": "362201",
+          "city": "Pattaya",
+          "prevRank": 30,
+          "change": 5,
+          "isNew": false,
+          "promoPct": null
+        },
+        {
+          "rank": 26,
+          "hotel": "Chiangmai Grandview Hotel & Convention Center",
+          "code": "164986",
+          "city": "Chiang Mai",
+          "prevRank": null,
+          "change": null,
+          "isNew": true,
+          "promoPct": null
+        },
+        {
+          "rank": 27,
+          "hotel": "Khum Phucome Hotel Chiang Mai",
+          "code": "640146",
+          "city": "Chiang Mai",
+          "prevRank": 9,
+          "change": -18,
+          "isNew": false,
+          "promoPct": null
+        }
+      ],
+      "insights": {
+        "topHotel": {
+          "hotel": "S Box Sukhumvit Hotel",
+          "city": "Bangkok"
+        },
+        "topClimber": {
+          "hotel": "Ramada by Wyndham Bangkok Ten Ekamai Residences",
+          "city": "Bangkok",
+          "change": 22
+        },
+        "topFaller": {
+          "hotel": "Khum Phucome Hotel Chiang Mai",
+          "city": "Chiang Mai",
+          "change": -18
+        },
+        "newCount": 11,
+        "newExample": {
+          "hotel": "Phuket Leelavadee Hua Ting Resort",
+          "city": "Patong"
+        },
+        "hotCity": {
+          "city": "Bangkok",
+          "count": 12
+        },
+        "risingCity": {
+          "city": "Bangkok",
+          "count": 5,
+          "up": 39
+        },
+        "climbCount": 9,
+        "fallCount": 5,
+        "actions": [
+          {
+            "key": "recRisingCity",
+            "p": {
+              "city": "Bangkok",
+              "n": 5
+            }
+          },
+          {
+            "key": "recClimber",
+            "p": {
+              "hotel": "Ramada by Wyndham Bangkok Ten Ekamai Residences",
+              "city": "Bangkok",
+              "n": 22
+            }
+          },
+          {
+            "key": "recNew",
+            "p": {
+              "n": 11,
+              "hotel": "Phuket Leelavadee Hua Ting Resort"
+            }
+          },
+          {
+            "key": "recHotCity",
+            "p": {
+              "city": "Bangkok",
+              "n": 12
+            }
+          }
+        ]
+      },
+      "cityRanking": [
+        {
+          "rank": 1,
+          "city": "Bangkok",
+          "prevRank": 1,
+          "change": 0,
+          "isNew": false,
+          "share": 50.4,
+          "hotels": 12
+        },
+        {
+          "rank": 2,
+          "city": "Patong",
+          "prevRank": 2,
+          "change": 0,
+          "isNew": false,
+          "share": 18.7,
+          "hotels": 3
+        },
+        {
+          "rank": 3,
+          "city": "Mai Khao",
+          "prevRank": 8,
+          "change": 5,
+          "isNew": false,
+          "share": 10.8,
+          "hotels": 1
+        },
+        {
+          "rank": 4,
+          "city": "Bang Sao Thong",
+          "prevRank": 5,
+          "change": 1,
+          "isNew": false,
+          "share": 3.6,
+          "hotels": 1
+        },
+        {
+          "rank": 5,
+          "city": "Wichit",
+          "prevRank": null,
+          "change": null,
+          "isNew": true,
+          "share": 3.6,
+          "hotels": 1
+        },
+        {
+          "rank": 6,
+          "city": "Nakhon Phanom",
+          "prevRank": 13,
+          "change": 7,
+          "isNew": false,
+          "share": 2.9,
+          "hotels": 1
+        },
+        {
+          "rank": 7,
+          "city": "Krabi",
+          "prevRank": 6,
+          "change": -1,
+          "isNew": false,
+          "share": 2.2,
+          "hotels": 1
+        },
+        {
+          "rank": 8,
+          "city": "Pattaya",
+          "prevRank": 7,
+          "change": -1,
+          "isNew": false,
+          "share": 2.2,
+          "hotels": 2
+        },
+        {
+          "rank": 9,
+          "city": "Maprao Island",
+          "prevRank": null,
+          "change": null,
+          "isNew": true,
+          "share": 2.2,
+          "hotels": 1
+        },
+        {
+          "rank": 10,
+          "city": "Chiang Mai",
+          "prevRank": 4,
+          "change": -6,
+          "isNew": false,
+          "share": 1.4,
+          "hotels": 2
+        },
+        {
+          "rank": 11,
+          "city": "Ko Lanta",
+          "prevRank": 11,
+          "change": 0,
+          "isNew": false,
+          "share": 1.4,
+          "hotels": 1
+        },
+        {
+          "rank": 12,
+          "city": "Bang Phli",
+          "prevRank": null,
+          "change": null,
+          "isNew": true,
+          "share": 0.7,
+          "hotels": 1
+        }
+      ],
+      "seasonality": {
+        "checkinMonths": [
+          {
+            "month": "2026-12",
+            "pct": 47.5
+          },
+          {
+            "month": "2027-01",
+            "pct": 25.4
+          },
+          {
+            "month": "2027-02",
+            "pct": 15.3
+          },
+          {
+            "month": "2027-03",
+            "pct": 5.1
+          },
+          {
+            "month": "2027-04",
+            "pct": 1.7
+          },
+          {
+            "month": "2027-05",
+            "pct": 1.7
+          },
+          {
+            "month": "2027-06",
+            "pct": 1.7
+          },
+          {
+            "month": "2027-07",
+            "pct": 1.7
+          }
+        ],
+        "losDist": [
+          {
+            "nights": "1",
+            "pct": 47.5
+          },
+          {
+            "nights": "2",
+            "pct": 25.4
+          },
+          {
+            "nights": "3",
+            "pct": 10.2
+          },
+          {
+            "nights": "4+",
+            "pct": 16.9
+          }
+        ],
+        "leadDist": [
+          {
+            "band": "<7",
+            "pct": 29.3
+          },
+          {
+            "band": "7-14",
+            "pct": 12.1
+          },
+          {
+            "band": "15-30",
+            "pct": 19
+          },
+          {
+            "band": "31-60",
+            "pct": 15.5
+          },
+          {
+            "band": "60+",
+            "pct": 24.1
+          }
+        ],
+        "dowDist": [
+          {
+            "dow": 0,
+            "pct": 10.2
+          },
+          {
+            "dow": 1,
+            "pct": 3.4
+          },
+          {
+            "dow": 2,
+            "pct": 13.6
+          },
+          {
+            "dow": 3,
+            "pct": 11.9
+          },
+          {
+            "dow": 4,
+            "pct": 11.9
+          },
+          {
+            "dow": 5,
+            "pct": 23.7
+          },
+          {
+            "dow": 6,
+            "pct": 25.4
+          }
+        ],
+        "avgLeadDays": 36,
+        "avgLOS": 2.4
+      },
+      "promotions": [],
+      "promoCities": [],
+      "promoSummary": {
+        "hotels": 0,
+        "maxPct": 0,
+        "avgPct": 0
+      },
+      "hardblock": [],
+      "hbCities": [],
+      "hbSummary": null,
+      "monthly": null
+    },
     "Malaysia": {
       "meta": {
         "en": "Malaysia",
@@ -63673,206 +64261,6 @@
           }
         ]
       }
-    },
-    "Thailand": {
-      "meta": {
-        "en": "Thailand",
-        "ko": "태국",
-        "zh": "泰国",
-        "vi": "Thái Lan",
-        "flag": "🇹🇭"
-      },
-      "total": 0,
-      "cities": [],
-      "hotels": [],
-      "insights": null,
-      "cityRanking": [],
-      "seasonality": null,
-      "newMarket": true,
-      "showcase": {
-        "total": 500,
-        "capped": true,
-        "regionCount": 77,
-        "topRegions": [
-          {
-            "name": "Bangkok",
-            "n": 47
-          },
-          {
-            "name": "Chiang Mai",
-            "n": 44
-          },
-          {
-            "name": "Krabi",
-            "n": 44
-          },
-          {
-            "name": "Pattaya",
-            "n": 43
-          },
-          {
-            "name": "Ko Lanta",
-            "n": 39
-          },
-          {
-            "name": "Patong",
-            "n": 32
-          },
-          {
-            "name": "Koh Samui",
-            "n": 26
-          },
-          {
-            "name": "Koh Tao",
-            "n": 17
-          },
-          {
-            "name": "Karon",
-            "n": 15
-          },
-          {
-            "name": "Hua Hin",
-            "n": 14
-          }
-        ],
-        "stars": [
-          {
-            "star": "5.0",
-            "n": 15
-          },
-          {
-            "star": "4.5",
-            "n": 7
-          },
-          {
-            "star": "4.0",
-            "n": 54
-          },
-          {
-            "star": "3.5",
-            "n": 53
-          },
-          {
-            "star": "3.0",
-            "n": 180
-          },
-          {
-            "star": "2.5",
-            "n": 92
-          },
-          {
-            "star": "2.0",
-            "n": 94
-          },
-          {
-            "star": "1.5",
-            "n": 4
-          },
-          {
-            "star": "1.0",
-            "n": 1
-          }
-        ],
-        "fiveStarCount": 15,
-        "featured": [
-          {
-            "code": 103770,
-            "en": "Jasmine City",
-            "ko": "Jasmine City",
-            "zh": null,
-            "region": "Bangkok",
-            "star": "5.0"
-          },
-          {
-            "code": 102416,
-            "en": "Montien Hotel Surawong Bangkok",
-            "ko": "몬티엔 호텔 수라웡 방콕 - SHA Extra Plus",
-            "zh": "曼谷苏拉旺梦天酒店 - SHA Extra Plus 认证",
-            "region": "Bangkok",
-            "star": "5.0"
-          },
-          {
-            "code": 106718,
-            "en": "lebua at State Tower",
-            "ko": "르부아 앳 스테이트 타워",
-            "zh": "国家大楼莲花酒店 - SHA Extra Plus 认证",
-            "region": "Bangkok",
-            "star": "5.0"
-          },
-          {
-            "code": 109299,
-            "en": "Rachamankha Hotel",
-            "ko": "라차만카 호텔 - SHA Extra Plus",
-            "zh": "拉查曼卡酒店 - SHA Extra Plus 认证",
-            "region": "Chiang Mai",
-            "star": "5.0"
-          },
-          {
-            "code": 106697,
-            "en": "Amora Beach Resort Phuket",
-            "ko": "아모라 비치 리조트 푸켓",
-            "zh": "阿莫拉海滩度假村普吉岛",
-            "region": "Choeng Thale",
-            "star": "5.0"
-          },
-          {
-            "code": 108816,
-            "en": "Trisara Villas & Residences Phuket",
-            "ko": "트리사라 빌라 & 레지던스 푸켓 - SHA Extra Plus",
-            "zh": "普吉岛特里萨拉别墅法义公寓式酒店 - SHA Extra Plus 认证",
-            "region": "Choeng Thale",
-            "star": "5.0"
-          },
-          {
-            "code": 108507,
-            "en": "Twinpalms Phuket",
-            "ko": "트윈팜스 푸켓",
-            "zh": "普吉双棕榈树",
-            "region": "Choeng Thale",
-            "star": "5.0"
-          },
-          {
-            "code": 104969,
-            "en": "Keemala",
-            "ko": "키말라",
-            "zh": "Keemala 酒店",
-            "region": "Kamala",
-            "star": "5.0"
-          },
-          {
-            "code": 107076,
-            "en": "Namaka Resort Kamala",
-            "ko": "나마카 리조트 카말라 - SHA Extra Plus",
-            "zh": "卡玛拉纳马卡度假村 - SHA Extra Plus 认证",
-            "region": "Kamala",
-            "star": "5.0"
-          },
-          {
-            "code": 107768,
-            "en": "Katathani Phuket Beach Resort",
-            "ko": "카타타니 푸켓 비치 리조트",
-            "zh": "卡塔塔尼普吉海滩度假村",
-            "region": "Karon",
-            "star": "5.0"
-          },
-          {
-            "code": 105391,
-            "en": "Nakamanda Resort And Spa",
-            "ko": "",
-            "zh": null,
-            "region": "Krabi",
-            "star": "5.0"
-          },
-          {
-            "code": 102938,
-            "en": "Avani Pattaya Resort",
-            "ko": "",
-            "zh": null,
-            "region": "Pattaya",
-            "star": "5.0"
-          }
-        ]
-      }
     }
   },
   "banners": {
@@ -64341,7 +64729,7 @@
         "code": "436152",
         "hotel": "S31 Sukhumvit Hotel",
         "city": "Bangkok",
-        "isNew": false
+        "isNew": true
       },
       {
         "tag": {
@@ -64516,7 +64904,7 @@
         "code": "842879",
         "hotel": "Villa Deva Resort and Hotel Bangkok",
         "city": "Bangkok",
-        "isNew": false
+        "isNew": true
       }
     ],
     "Hong Kong": [
