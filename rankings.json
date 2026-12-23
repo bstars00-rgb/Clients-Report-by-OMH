@@ -64089,35 +64089,6 @@
           "en": "NEW",
           "zh": "新上线"
         },
-        "image": "banners/th-vela.jpg",
-        "lines": {
-          "ko": [
-            "방콕 라차테위 중심, BTS·시암 쇼핑가 도보권.",
-            "세련된 디자인과 편안함을 갖춘 도심 속 휴식처.",
-            "신규 등록 — 많은 홍보·판매 부탁드립니다!"
-          ],
-          "en": [
-            "In the heart of Bangkok, steps from BTS Ratchathewi.",
-            "A cozy urban escape with modern, thoughtful design.",
-            "Newly listed — please promote and sell!"
-          ],
-          "zh": [
-            "位于曼谷市中心，紧邻 BTS 与暹罗商圈。",
-            "设计现代舒适的都市休憩之所。",
-            "全新上线，敬请大力推广销售！"
-          ]
-        },
-        "code": "239237",
-        "hotel": "VELA be Bangkok Ratchathewi",
-        "city": "Bangkok",
-        "isNew": false
-      },
-      {
-        "tag": {
-          "ko": "신규 등록",
-          "en": "NEW",
-          "zh": "新上线"
-        },
         "image": "banners/th-irene.jpg",
         "lines": {
           "ko": [
@@ -64225,6 +64196,151 @@
         },
         "code": "436152",
         "hotel": "S31 Sukhumvit Hotel",
+        "city": "Bangkok",
+        "isNew": false
+      },
+      {
+        "tag": {
+          "ko": "신규 등록",
+          "en": "NEW",
+          "zh": "新上线"
+        },
+        "image": "banners/th-andakira.jpg",
+        "lines": {
+          "ko": [
+            "푸켓 파통 비치 중심의 모던·시크 디자인 호텔.",
+            "파통 시내와 안다만해 전망을 품은 세련된 도심 숙소.",
+            "신규 등록 — 많은 홍보·판매 부탁드립니다!"
+          ],
+          "en": [
+            "Contemporary, chic design hotel in the heart of Patong Beach, Phuket.",
+            "Stylish urban comfort with Patong skyline and Andaman Sea views.",
+            "Newly listed — please promote and sell!"
+          ],
+          "zh": [
+            "普吉巴东海滩中心的现代时尚设计酒店。",
+            "坐拥巴东市景与安达曼海景的雅致都市住宿。",
+            "全新上线，敬请大力推广销售！"
+          ]
+        },
+        "code": "362133",
+        "hotel": "Andakira Hotel",
+        "city": "Phuket",
+        "isNew": false
+      },
+      {
+        "tag": {
+          "ko": "신규 등록",
+          "en": "NEW",
+          "zh": "新上线"
+        },
+        "image": "",
+        "lines": {
+          "ko": [
+            "푸켓 파통 중심의 모던 미니멀 호텔.",
+            "융씰론 몰·반잔 마켓·방라 로드 도보권.",
+            "신규 등록 — 많은 홍보·판매 부탁드립니다!"
+          ],
+          "en": [
+            "Modern minimalist hotel in the heart of Patong, Phuket.",
+            "Steps from Jungceylon Mall, Banzaan Market and Bangla Road.",
+            "Newly listed — please promote and sell!"
+          ],
+          "zh": [
+            "普吉巴东核心地段的现代简约酒店。",
+            "步行可达尚泰购物中心、班赞市场与邦拉路。",
+            "全新上线，敬请大力推广销售！"
+          ]
+        },
+        "code": "739680",
+        "hotel": "The AIM Patong Hotel",
+        "city": "Phuket",
+        "isNew": false
+      },
+      {
+        "tag": {
+          "ko": "신규 등록",
+          "en": "NEW",
+          "zh": "新上线"
+        },
+        "image": "",
+        "lines": {
+          "ko": [
+            "파타야 중심의 편안하고 개성 있는 호텔.",
+            "파타야 비치·센트럴 페스티벌 도보권.",
+            "신규 등록 — 파타야 수요에 적극 판매 부탁!"
+          ],
+          "en": [
+            "Comfortable, character-filled hotel in central Pattaya.",
+            "A short walk to Pattaya Beach and Central Festival.",
+            "Newly listed — sell actively for Pattaya demand!"
+          ],
+          "zh": [
+            "芭堤雅市中心舒适而富有个性的酒店。",
+            "步行可达芭堤雅海滩与中央节日购物中心。",
+            "全新上线，敬请积极销售芭堤雅需求！"
+          ]
+        },
+        "code": "1041258",
+        "hotel": "Garner Hotel Pattaya Central",
+        "city": "Pattaya",
+        "isNew": false
+      },
+      {
+        "tag": {
+          "ko": "신규 등록",
+          "en": "NEW",
+          "zh": "新上线"
+        },
+        "image": "",
+        "lines": {
+          "ko": [
+            "방콕 센트럴 피어 옆, IHG 홀리데이 인 익스프레스.",
+            "사판 탁신 BTS·사톤 선착장 사이, 시내 이동 편리.",
+            "신규 등록 — 방콕 수요에 적극 판매 부탁!"
+          ],
+          "en": [
+            "IHG's Holiday Inn Express by Bangkok's Central Pier.",
+            "Between Saphan Taksin BTS and Sathorn Pier — easy access citywide.",
+            "Newly listed — sell actively for Bangkok demand!"
+          ],
+          "zh": [
+            "曼谷中央码头旁的 IHG 快捷假日酒店。",
+            "位于沙潘他信 BTS 与沙吞码头之间，出行便捷。",
+            "全新上线，敬请积极销售曼谷需求！"
+          ]
+        },
+        "code": "956673",
+        "hotel": "Holiday Inn Express & Suites Bangkok Central Pier",
+        "city": "Bangkok",
+        "isNew": false
+      },
+      {
+        "tag": {
+          "ko": "신규 등록",
+          "en": "NEW",
+          "zh": "新上线"
+        },
+        "image": "banners/th-villadeva.jpg",
+        "lines": {
+          "ko": [
+            "방콕 대사관·비즈니스 지구의 태국 전통 감성 리조트 호텔.",
+            "전통의 멋과 현대적 편안함이 어우러진 도심 속 휴식처.",
+            "신규 등록 — 방콕 수요에 적극 판매 부탁!"
+          ],
+          "en": [
+            "Thai-inspired resort hotel in Bangkok's embassy and business district.",
+            "A serene retreat where heritage charm meets modern living.",
+            "Newly listed — sell actively for Bangkok demand!"
+          ],
+          "zh": [
+            "曼谷使馆与商务区的泰式风情度假酒店。",
+            "传统韵味与现代舒适交融的都市静谧之所。",
+            "全新上线，敬请积极销售曼谷需求！"
+          ]
+        },
+        "code": "842879",
+        "hotel": "Villa Deva Resort and Hotel Bangkok",
         "city": "Bangkok",
         "isNew": false
       }
